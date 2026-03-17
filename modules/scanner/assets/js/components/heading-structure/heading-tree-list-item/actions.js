@@ -1,18 +1,18 @@
 import Button from '@elementor/ui/Button';
 import Checkbox from '@elementor/ui/Checkbox';
+import { __ } from '@wordpress/i18n';
 import PropTypes from 'prop-types';
 import { useToastNotification } from '@ea11y-apps/global/hooks';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 import { useHeadingStructureContext } from '@ea11y-apps/scanner/context/heading-structure-context';
 import { useHeadingNodeManipulation } from '@ea11y-apps/scanner/hooks/use-heading-node-manipulation';
-import { EA11Y_RULES } from '@ea11y-apps/scanner/rules';
+import { WP_CYBERNEXT_RULES } from '@ea11y-apps/scanner/rules';
 import {
 	StyledListItemActionsWrapper,
 	StyledListItemDismissLabel,
 } from '@ea11y-apps/scanner/styles/heading-structure.styles';
 import { HEADING_STATUS } from '@ea11y-apps/scanner/types/heading';
 import { getHeadingXpath } from '@ea11y-apps/scanner/utils/page-headings';
-import { __ } from '@wordpress/i18n';
 
 const HeadingTreeListItemActions = ({
 	node,
@@ -139,7 +139,7 @@ HeadingTreeListItemActions.propTypes = {
 	setIsDismiss: PropTypes.func.isRequired,
 	setIsSubmitted: PropTypes.func.isRequired,
 	displayLevel: PropTypes.string.isRequired,
-	violation: PropTypes.oneOf(Object.values(EA11Y_RULES)),
+	violation: PropTypes.oneOf(Object.values(WP_CYBERNEXT_RULES)),
 	isExpanded: PropTypes.bool.isRequired,
 };
 

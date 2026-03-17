@@ -1,7 +1,7 @@
-import { useSettings } from '@ea11y/hooks';
 import { store as coreDataStore } from '@wordpress/core-data';
 import { useSelect } from '@wordpress/data';
 import { useEffect, useState } from '@wordpress/element';
+import { useSettings } from '@ea11y/hooks';
 import { useAnalyticsContext } from '../contexts/analytics-context';
 import { calculatePlanUsage } from '../utils';
 

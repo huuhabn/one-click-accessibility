@@ -4,6 +4,7 @@ import Box from '@elementor/ui/Box';
 import Radio from '@elementor/ui/Radio';
 import Tooltip from '@elementor/ui/Tooltip';
 import Typography from '@elementor/ui/Typography';
+import { __ } from '@wordpress/i18n';
 import { ManualFixForm } from '@ea11y-apps/scanner/components/manual-fix-form';
 import { uxMessaging } from '@ea11y-apps/scanner/constants/ux-messaging';
 import { useScannerWizardContext } from '@ea11y-apps/scanner/context/scanner-wizard-context';
@@ -11,7 +12,6 @@ import {
 	StyledAccordion,
 	StyledAccordionSummary,
 } from '@ea11y-apps/scanner/styles/manual-fixes.styles';
-import { __ } from '@wordpress/i18n';
 
 export const ManualLayout = () => {
 	const {

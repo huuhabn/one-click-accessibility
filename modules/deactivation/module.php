@@ -1,11 +1,11 @@
 <?php
 
-namespace EA11y\Modules\Deactivation;
+namespace WpCyberNext\Modules\Deactivation;
 
-use EA11y\Classes\Logger;
-use EA11y\Classes\Module_Base;
-use EA11y\Classes\Utils;
-use EA11y\Classes\Services\Client;
+use WpCyberNext\Logger;
+use WpCyberNext\ModuleBase;
+use WpCyberNext\Utils;
+use WpCyberNext\Services\Client;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly.
@@ -14,7 +14,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * Class Module
  */
-class Module extends Module_Base {
+class Module extends ModuleBase {
 
 	const SERVICE_ENDPOINT = 'feedback/deactivation';
 
@@ -231,7 +231,7 @@ class Module extends Module_Base {
 	private function prepare_feedback_data( string $reason, string $additional_data = '' ): array {
 		$data = [
 			'app'         => 'ally',
-			'app_version' => EA11Y_VERSION,
+			'app_version' => WP_CYBERNEXT_VERSION,
 			'selected_answer'         => $reason,
 			'site_url'       => home_url(),
 			'wp_version'     => get_bloginfo( 'version' ),

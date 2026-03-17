@@ -1,8 +1,8 @@
 <?php
 
-namespace EA11y\Modules\Remediation\Rest;
+namespace WpCyberNext\Modules\Remediation\Rest;
 
-use EA11y\Modules\Remediation\Classes\Route_Base;
+use WpCyberNext\Modules\Remediation\Classes\RouteBase;
 use Throwable;
 use WP_Error;
 use WP_REST_Response;
@@ -11,7 +11,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly
 }
 
-class Dismiss_Heading_Issue extends Route_Base {
+class Dismiss_Heading_Issue extends RouteBase {
 	const META_KEY = 'ea11y-scanner-heading-issues-dismissed';
 	public string $path = 'dismiss-heading-issue';
 

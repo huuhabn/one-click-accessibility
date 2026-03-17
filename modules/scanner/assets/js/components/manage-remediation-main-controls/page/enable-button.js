@@ -1,7 +1,7 @@
 import ReloadIcon from '@elementor/icons/ReloadIcon';
 import Button from '@elementor/ui/Button';
-import { useManageActions } from '@ea11y-apps/scanner/hooks/use-manage-actions';
 import { __ } from '@wordpress/i18n';
+import { useManageActions } from '@ea11y-apps/scanner/hooks/use-manage-actions';
 
 export const EnableButton = () => {
 	const { updateAllRemediationForPage } = useManageActions();

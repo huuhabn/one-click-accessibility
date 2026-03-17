@@ -2,11 +2,11 @@ import SearchIcon from '@elementor/icons/SearchIcon';
 import InputAdornment from '@elementor/ui/InputAdornment';
 import TextField from '@elementor/ui/TextField';
 import { styled } from '@elementor/ui/styles';
+import { useState, useRef } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import { useDebouncedCallback } from 'use-debounce';
 import Button from '@ea11y/components/button';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
-import { useState, useRef } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 import { useAccessibilityAssistantContext } from '../../../contexts/accessibility-assistant-context';
 
 const AccessibilityAssistantResultsSearch = () => {

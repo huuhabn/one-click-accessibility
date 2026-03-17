@@ -13,9 +13,9 @@ import {
 	pieArcLabelClasses,
 	PieChart as MuiPieChart,
 } from '@mui/x-charts/PieChart';
+import { __ } from '@wordpress/i18n';
 import PropTypes from 'prop-types';
 import { BLOCK_TITLES } from '@ea11y-apps/global/constants';
-import { __ } from '@wordpress/i18n';
 import StatsPieTooltip from '../tooltip';
 
 const PieChart = ({ issueByCategory, loading, noResultsState }) => {

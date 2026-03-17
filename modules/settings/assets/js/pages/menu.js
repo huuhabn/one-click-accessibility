@@ -1,5 +1,7 @@
 import Box from '@elementor/ui/Box';
 import { styled } from '@elementor/ui/styles';
+import { useEffect } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import { BottomBar, WidgetActivationSettings } from '@ea11y/components';
 import SkipToContentSettings from '@ea11y/components/skip-to-content-settings';
 import { MenuSettings, WidgetPreview } from '@ea11y/layouts';
@@ -9,8 +11,6 @@ import {
 	StyledTitle,
 } from '@ea11y/pages/pages.styles';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
-import { useEffect } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 
 const Menu = () => {
 	useEffect(() => {

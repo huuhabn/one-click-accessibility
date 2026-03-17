@@ -1,6 +1,6 @@
 <?php
 
-namespace EA11y\Modules\Settings\Classes;
+namespace WpCyberNext\Modules\Settings\Classes;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly.

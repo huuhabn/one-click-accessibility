@@ -1,5 +1,6 @@
 import Button from '@elementor/ui/Button';
 import Typography from '@elementor/ui/Typography';
+import { __ } from '@wordpress/i18n';
 import { BLOCKS, ROOT_ID } from '@ea11y-apps/scanner/constants';
 import { useScannerWizardContext } from '@ea11y-apps/scanner/context/scanner-wizard-context';
 import { useTabsContext } from '@ea11y-apps/scanner/context/tabs-context';
@@ -9,7 +10,6 @@ import {
 	StateContainer,
 } from '@ea11y-apps/scanner/styles/app.styles';
 import { closeWidget } from '@ea11y-apps/scanner/utils/close-widget';
-import { __ } from '@wordpress/i18n';
 
 export const ResolvedMessage = () => {
 	const { remediations } = useScannerWizardContext();

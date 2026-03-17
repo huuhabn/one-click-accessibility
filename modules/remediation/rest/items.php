@@ -1,11 +1,11 @@
 <?php
 
-namespace EA11y\Modules\Remediation\Rest;
+namespace WpCyberNext\Modules\Remediation\Rest;
 
-use EA11y\Modules\Remediation\Classes\Route_Base;
-use EA11y\Modules\Remediation\Database\Page_Entry;
-use EA11y\Modules\Remediation\Database\Remediation_Entry;
-use EA11y\Modules\Remediation\Database\Remediation_Table;
+use WpCyberNext\Modules\Remediation\Classes\RouteBase;
+use WpCyberNext\Modules\Remediation\Database\Page_Entry;
+use WpCyberNext\Modules\Remediation\Database\Remediation_Entry;
+use WpCyberNext\Modules\Remediation\Database\Remediation_Table;
 use Throwable;
 use WP_Error;
 use WP_REST_Response;
@@ -14,7 +14,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly
 }
 
-class Items extends Route_Base {
+class Items extends RouteBase {
 	public string $path = 'items';
 
 	public function get_methods(): array {

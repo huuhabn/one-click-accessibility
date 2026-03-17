@@ -8,12 +8,12 @@ import Tabs from '@elementor/ui/Tabs';
 import Typography from '@elementor/ui/Typography';
 import { styled } from '@elementor/ui/styles';
 import useTabs from '@elementor/ui/useTabs';
+import { useState } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import {
 	PositionSettingsDesktop,
 	PositionSettingsMobile,
 } from '@ea11y/layouts';
-import { useState } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 
 const TABS = {
 	one: 'one',

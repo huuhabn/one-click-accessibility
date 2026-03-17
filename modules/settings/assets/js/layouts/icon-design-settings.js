@@ -2,13 +2,13 @@ import Box from '@elementor/ui/Box';
 import Grid from '@elementor/ui/Grid';
 import Typography from '@elementor/ui/Typography';
 import { styled } from '@elementor/ui/styles';
+import { __ } from '@wordpress/i18n';
 import {
 	ColorPicker,
 	IconRadius,
 	IconSelect,
 	IconSize,
 } from '@ea11y/components';
-import { __ } from '@wordpress/i18n';
 
 const IconDesignSettings = (props) => {
 	return (

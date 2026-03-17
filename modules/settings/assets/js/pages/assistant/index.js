@@ -1,6 +1,7 @@
 import Box from '@elementor/ui/Box';
 import Container from '@elementor/ui/Container';
 import { styled } from '@elementor/ui/styles';
+import { useEffect } from '@wordpress/element';
 import AccessibilityAssistantEmptyState from '@ea11y/pages/assistant/empty-state';
 import AccessibilityAssistantHeading from '@ea11y/pages/assistant/heading';
 import AccessibilityAssistantNoResultsState from '@ea11y/pages/assistant/no-results-state';
@@ -8,7 +9,6 @@ import AccessibilityAssistantResultsHeading from '@ea11y/pages/assistant/results
 import AccessibilityAssistantResultsTable from '@ea11y/pages/assistant/results/table';
 import AccessibilityAssistantStats from '@ea11y/pages/assistant/stats';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
-import { useEffect } from '@wordpress/element';
 import { useAccessibilityAssistantContext } from '../../contexts/accessibility-assistant-context';
 
 const AccessibilityAssistant = () => {

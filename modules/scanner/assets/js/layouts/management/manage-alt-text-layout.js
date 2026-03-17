@@ -1,3 +1,4 @@
+import { useState } from '@wordpress/element';
 import { AltTextForm } from '@ea11y-apps/scanner/components/alt-text-form';
 import { FormNavigation } from '@ea11y-apps/scanner/components/form-navigation';
 import { ManageAltText } from '@ea11y-apps/scanner/components/manage-alt-text';
@@ -5,7 +6,6 @@ import { BLOCKS } from '@ea11y-apps/scanner/constants';
 import { useScannerWizardContext } from '@ea11y-apps/scanner/context/scanner-wizard-context';
 import { StyledContent } from '@ea11y-apps/scanner/styles/app.styles';
 import { getElementByXPath } from '@ea11y-apps/scanner/utils/get-element-by-xpath';
-import { useState } from '@wordpress/element';
 
 export const ManageAltTextLayout = () => {
 	const {

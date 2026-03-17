@@ -1,12 +1,12 @@
 <?php
 
-namespace EA11y\Modules\Scanner\Components;
+namespace WpCyberNext\Modules\Scanner\Components;
 
-use EA11y\Classes\Database\Exceptions\Missing_Table_Exception;
-use EA11y\Modules\Remediation\Classes\Utils;
-use EA11y\Modules\Remediation\Database\Page_Entry;
-use EA11y\Modules\Remediation\Database\Page_Table;
-use EA11y\Modules\Scanner\Database\Scan_Entry;
+use WpCyberNext\Database\Exceptions\MissingTableException;
+use WpCyberNext\Modules\Remediation\Classes\Utils;
+use WpCyberNext\Modules\Remediation\Database\Page_Entry;
+use WpCyberNext\Modules\Remediation\Database\Page_Table;
+use WpCyberNext\Modules\Scanner\Database\Scan_Entry;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly.
@@ -31,7 +31,7 @@ class List_Column {
 	}
 
 	public function add_accessibility_column( $columns ) {
-		$columns['accessibility_status'] = '<a class="ea11y-tooltip ea11y-tooltip-n ea11y-tooltip-hidden" data-label="' . esc_attr__( 'Ally', 'pojo-accessibility' ) . '"><img src="' . esc_url( EA11Y_ASSETS_URL . 'images/logo.svg' ) . '" alt="" style="width:20px; height:20px; vertical-align:middle; margin-right:8px;" /></a><span class="ea11y-column-title" title="' . esc_attr__( 'Ally', 'pojo-accessibility' ) . '">' . esc_html__( 'Ally', 'pojo-accessibility' ) . '</span>';
+		$columns['accessibility_status'] = '<a class="ea11y-tooltip ea11y-tooltip-n ea11y-tooltip-hidden" data-label="' . esc_attr__( 'Ally', 'pojo-accessibility' ) . '"><img src="' . esc_url( WP_CYBERNEXT_ASSETS_URL . 'images/logo.svg' ) . '" alt="" style="width:20px; height:20px; vertical-align:middle; margin-right:8px;" /></a><span class="ea11y-column-title" title="' . esc_attr__( 'Ally', 'pojo-accessibility' ) . '">' . esc_html__( 'Ally', 'pojo-accessibility' ) . '</span>';
 		return $columns;
 	}
 
@@ -59,7 +59,7 @@ class List_Column {
 				'by' => Page_Table::URL,
 				'value' => $url,
 			] );
-		} catch ( Missing_Table_Exception $e ) {
+		} catch ( MissingTableException $e ) {
 			return null;
 		}
 	}
@@ -88,7 +88,7 @@ class List_Column {
 		$assistant_url = esc_url( $url . $separator . 'open-ea11y-assistant=1&open-ea11y-assistant-src=WP' );
 
 		if ( $passed ) {
-			$content = '<img src="' . esc_url( EA11Y_ASSETS_URL . 'images/check-icon.svg' ) . '" alt="' . esc_attr__( 'All accessibility issues resolved', 'pojo-accessibility' ) . '" style="width:24px; height:24px;" />';
+			$content = '<img src="' . esc_url( WP_CYBERNEXT_ASSETS_URL . 'images/check-icon.svg' ) . '" alt="' . esc_attr__( 'All accessibility issues resolved', 'pojo-accessibility' ) . '" style="width:24px; height:24px;" />';
 		} else {
 			if ( $has_scan_data ) {
 				$issues_left = $violation - $resolved;
@@ -152,9 +152,9 @@ class List_Column {
 		// Enqueue JavaScript
 		wp_enqueue_script(
 			'ea11y-list-column',
-			EA11Y_URL . 'modules/scanner/assets/js/list-column.js',
+			WP_CYBERNEXT_URL . 'modules/scanner/assets/js/list-column.js',
 			[],
-			EA11Y_VERSION,
+			WP_CYBERNEXT_VERSION,
 			true
 		);
 

@@ -1,8 +1,8 @@
 import CircleCheckFilledIcon from '@elementor/icons/CircleCheckFilledIcon';
 import CircularProgress from '@elementor/ui/CircularProgress';
 import Radio from '@elementor/ui/Radio';
-import PropTypes from 'prop-types';
 import { __ } from '@wordpress/i18n';
+import PropTypes from 'prop-types';
 
 const CardSelectionIndicator = ({
 	isLoading,

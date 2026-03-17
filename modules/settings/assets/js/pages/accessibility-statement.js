@@ -7,6 +7,8 @@ import Radio from '@elementor/ui/Radio';
 import RadioGroup from '@elementor/ui/RadioGroup';
 import Typography from '@elementor/ui/Typography';
 import { styled } from '@elementor/ui/styles';
+import { useEffect, useState } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import { StatementGenerator } from '@ea11y/components';
 import Button from '@ea11y/components/button';
 import { useModal, useSettings } from '@ea11y/hooks';
@@ -24,8 +26,6 @@ import {
 import { GOLINKS } from '@ea11y-apps/global/constants';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 import { injectTemplateVars } from '@ea11y-apps/global/utils/inject-template-vars';
-import { useEffect, useState } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 
 const AccessibilityStatement = () => {
 	const { accessibilityStatementData } = useSettings();

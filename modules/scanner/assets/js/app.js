@@ -1,6 +1,8 @@
 import Box from '@elementor/ui/Box';
 import ErrorBoundary from '@elementor/ui/ErrorBoundary';
 import Tab from '@elementor/ui/Tab';
+import { useEffect, useRef } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import { FocusTrap } from 'focus-trap-react';
 import Notifications from '@ea11y-apps/global/components/notifications';
 import { useNotificationSettings } from '@ea11y-apps/global/hooks/use-notifications';
@@ -32,8 +34,6 @@ import {
 	AppsTabs,
 } from '@ea11y-apps/scanner/styles/app.styles';
 import { removeExistingFocus } from '@ea11y-apps/scanner/utils/focus-on-element';
-import { useEffect, useRef } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 
 const App = () => {
 	const { notificationMessage, notificationType } = useNotificationSettings();

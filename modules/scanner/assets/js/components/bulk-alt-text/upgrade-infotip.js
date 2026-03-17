@@ -4,11 +4,11 @@ import CardActions from '@elementor/ui/CardActions';
 import CardContent from '@elementor/ui/CardContent';
 import CardHeader from '@elementor/ui/CardHeader';
 import Typography from '@elementor/ui/Typography';
+import { useEffect } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import { mixpanelEvents } from '@ea11y-apps/global/services/mixpanel/mixpanel-events';
 import { mixpanelService } from '@ea11y-apps/global/services/mixpanel/mixpanel-service';
 import { BULK_UPGRADE_URL } from '@ea11y-apps/scanner/constants';
-import { useEffect } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 
 const UpgradeInfotip = ({ trigger, action }) => {
 	useEffect(() => {

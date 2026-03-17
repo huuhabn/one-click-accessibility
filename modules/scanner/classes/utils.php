@@ -1,10 +1,10 @@
 <?php
 
-namespace EA11y\Modules\Scanner\Classes;
+namespace WpCyberNext\Modules\Scanner\Classes;
 
-use EA11y\Modules\Remediation\Database\Page_Entry;
-use EA11y\Modules\Remediation\Database\Remediation_Entry;
-use EA11y\Modules\Scanner\Database\Scan_Entry;
+use WpCyberNext\Modules\Remediation\Database\Page_Entry;
+use WpCyberNext\Modules\Remediation\Database\Remediation_Entry;
+use WpCyberNext\Modules\Scanner\Database\Scan_Entry;
 use Exception;
 
 if ( ! defined( 'ABSPATH' ) ) {

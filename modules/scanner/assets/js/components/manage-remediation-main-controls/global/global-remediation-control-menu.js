@@ -5,6 +5,8 @@ import Button from '@elementor/ui/Button';
 import Menu from '@elementor/ui/Menu';
 import MenuItem from '@elementor/ui/MenuItem';
 import MenuItemText from '@elementor/ui/MenuItemText';
+import { useRef, useState } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import PropTypes from 'prop-types';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 import {
@@ -14,8 +16,6 @@ import {
 import { useScannerWizardContext } from '@ea11y-apps/scanner/context/scanner-wizard-context';
 import { useGlobalManageActions } from '@ea11y-apps/scanner/hooks/use-global-manage-actions';
 import { StyledBanIcon } from '@ea11y-apps/scanner/styles/app.styles';
-import { useRef, useState } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 
 const GlobalRemediationControlMenu = ({ isAllExcluded, isAllDisabled }) => {
 	const { globalRemediations } = useScannerWizardContext();

@@ -1,9 +1,9 @@
 import Card from '@elementor/ui/Card';
 import CardHeader from '@elementor/ui/CardHeader';
 import Typography from '@elementor/ui/Typography';
+import { __ } from '@wordpress/i18n';
 import { CustomSwitch, ProItemInfotip } from '@ea11y/components';
 import { useSettings, useToggleSetting } from '@ea11y/hooks';
-import { __ } from '@wordpress/i18n';
 import { PRO_FEATURES } from '../constants/index';
 
 const LogoSettings = () => {

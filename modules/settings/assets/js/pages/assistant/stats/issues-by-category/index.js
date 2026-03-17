@@ -1,7 +1,7 @@
-import ValueLoader from '@ea11y/pages/assistant/loaders/value-loader';
-import AccessibilityAssistantTooltip from '@ea11y/pages/assistant/tooltip';
 import { lazy, Suspense } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';
+import ValueLoader from '@ea11y/pages/assistant/loaders/value-loader';
+import AccessibilityAssistantTooltip from '@ea11y/pages/assistant/tooltip';
 import {
 	StyledStatsItem,
 	StyledStatsItemContent,

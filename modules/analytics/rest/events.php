@@ -1,12 +1,12 @@
 <?php
 
-namespace EA11y\Modules\Analytics\Rest;
+namespace WpCyberNext\Modules\Analytics\Rest;
 
-use EA11y\Classes\Logger;
-use EA11y\Modules\Analytics\Classes\Route_Base;
-use EA11y\Modules\Analytics\Database\Analytics_Entry;
-use EA11y\Modules\Analytics\Database\Analytics_Table;
-use EA11y\Modules\Settings\Classes\Settings;
+use WpCyberNext\Logger;
+use WpCyberNext\Modules\Analytics\Classes\RouteBase;
+use WpCyberNext\Modules\Analytics\Database\Analytics_Entry;
+use WpCyberNext\Modules\Analytics\Database\Analytics_Table;
+use WpCyberNext\Modules\Settings\Classes\Settings;
 use Throwable;
 use WP_REST_Request;
 use WP_REST_Response;
@@ -15,7 +15,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly
 }
 
-class Events extends Route_Base {
+class Events extends RouteBase {
 	protected $auth = false;
 	public string $path = 'events';
 

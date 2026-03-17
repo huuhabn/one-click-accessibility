@@ -1,4 +1,3 @@
-import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 import { speak } from '@wordpress/a11y';
 import {
 	createContext,
@@ -8,6 +7,7 @@ import {
 	useCallback,
 } from '@wordpress/element';
 import { sprintf, __ } from '@wordpress/i18n';
+import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 import APISettings from '../api';
 
 const AccessibilityAssistantContext = createContext(null);

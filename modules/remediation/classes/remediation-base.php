@@ -1,6 +1,6 @@
 <?php
 
-namespace EA11y\Modules\Remediation\Classes;
+namespace WpCyberNext\Modules\Remediation\Classes;
 
 use DOMDocument;
 use DOMElement;

@@ -2,6 +2,7 @@ import Box from '@elementor/ui/Box';
 import FormControlLabel from '@elementor/ui/FormControlLabel';
 import Switch from '@elementor/ui/Switch';
 import Typography from '@elementor/ui/Typography';
+import { __ } from '@wordpress/i18n';
 import {
 	AlignmentMatrixControl,
 	PositionControl,
@@ -9,7 +10,6 @@ import {
 } from '@ea11y/components';
 import { useIconPosition } from '@ea11y/hooks';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
-import { __ } from '@wordpress/i18n';
 
 const PositionSettingsMobile = () => {
 	const { iconPosition, updateIconPosition } = useIconPosition();

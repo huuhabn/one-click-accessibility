@@ -1,7 +1,7 @@
 import AlertTitle from '@elementor/ui/AlertTitle';
 import Typography from '@elementor/ui/Typography';
 import PropTypes from 'prop-types';
-import { EA11Y_RULES } from '@ea11y-apps/scanner/rules';
+import { WP_CYBERNEXT_RULES } from '@ea11y-apps/scanner/rules';
 import { StyledListItemAlert } from '@ea11y-apps/scanner/styles/heading-structure.styles';
 import { HEADING_STATUS } from '@ea11y-apps/scanner/types/heading';
 import { VIOLATION_PARAMS } from '../constants';
@@ -20,7 +20,7 @@ const HeadingTreeListItemAlert = ({ status, violation }) => {
 
 HeadingTreeListItemAlert.propTypes = {
 	status: PropTypes.oneOf(Object.values(HEADING_STATUS)).isRequired,
-	violation: PropTypes.oneOf(Object.values(EA11Y_RULES)).isRequired,
+	violation: PropTypes.oneOf(Object.values(WP_CYBERNEXT_RULES)).isRequired,
 };
 
 export default HeadingTreeListItemAlert;

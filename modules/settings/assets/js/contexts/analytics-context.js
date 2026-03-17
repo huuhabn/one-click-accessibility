@@ -1,11 +1,11 @@
-import { useStorage } from '@ea11y/hooks';
-import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 import {
 	createContext,
 	useContext,
 	useEffect,
 	useState,
 } from '@wordpress/element';
+import { useStorage } from '@ea11y/hooks';
+import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 import APISettings from '../api';
 
 const AnalyticsContext = createContext(null);

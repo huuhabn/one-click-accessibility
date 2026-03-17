@@ -1,10 +1,10 @@
 import Box from '@elementor/ui/Box';
 import { styled } from '@elementor/ui/styles';
+import { __ } from '@wordpress/i18n';
 import PropTypes from 'prop-types';
 import IssuesByCategory from '@ea11y/pages/assistant/stats/issues-by-category/';
 import IssuesByLevel from '@ea11y/pages/assistant/stats/issues-by-level/';
 import StatsCounter from '@ea11y/pages/assistant/stats/stats-counter/';
-import { __ } from '@wordpress/i18n';
 
 const AccessibilityAssistantStats = ({ stats, loading, noResultsState }) => {
 	const openIssues = stats.issues_total - stats.issues_fixed;

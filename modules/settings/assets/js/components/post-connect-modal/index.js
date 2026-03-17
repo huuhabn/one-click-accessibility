@@ -2,12 +2,12 @@ import Grid from '@elementor/ui/Grid';
 import Modal from '@elementor/ui/Modal';
 import Typography from '@elementor/ui/Typography';
 import { styled } from '@elementor/ui/styles';
+import { useEffect } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import Button from '@ea11y/components/button';
 import { useModal, useStorage } from '@ea11y/hooks';
 import { PostConnectModalIcon } from '@ea11y/icons';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
-import { useEffect } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 
 const StyledGrid = styled(Grid)`
 	display: flex;

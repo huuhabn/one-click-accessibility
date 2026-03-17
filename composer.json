@@ -1,14 +1,8 @@
 {
-	"name": "pojome/pojo-accessibility",
-	"description": "pojo accessibility",
+	"name": "huuhabn/wp-cybernext",
+	"description": "CyberNext provides a flexible, modular toolkit for WordPress, allowing you to enable only the features you need.",
 	"minimum-stability": "dev",
 	"license": "gpl2",
-	"authors": [
-		{
-			"name": "Yakir Sitbon",
-			"email": "yakir@pojo.me"
-		}
-	],
 	"require-dev": {
 		"johnpbloch/wordpress-core": "^6.0",
 		"dealerdirect/phpcodesniffer-composer-installer": "^0.7.1",
@@ -37,26 +31,18 @@
 		"ext-dom": "*",
 		"ext-ctype": "*",
 		"ext-mbstring": "*",
-		"elementor/wp-notifications-package": "^1.2.0",
-		"elementor/wp-one-package": "1.0.54"
+		"elementor/wp-notifications-package": "^1.2.0"
+	},
+	"autoload": {
+		"psr-4": {
+			"WpCyberNext\\": "includes/",
+			"WpCyberNext\\Modules\\": "modules/"
+		}
 	},
 	"config": {
 		"allow-plugins": {
 			"composer/installers": true,
 			"dealerdirect/phpcodesniffer-composer-installer": true
 		}
-	},
-	"repositories": [
-		{
-			"type": "vcs",
-			"url": "git@github.com:elementor/eunit.git"
-		},
-		{
-			"type": "composer",
-			"url": "https://composer.elementor.com",
-			"only": [
-				"elementor/wp-one-package"
-			]
-		}
-	]
+	}
 }

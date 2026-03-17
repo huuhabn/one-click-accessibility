@@ -1,3 +1,4 @@
+import { useEffect, useState } from '@wordpress/element';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 import { ColorContrastForm } from '@ea11y-apps/scanner/components/color-contrast-form';
 import { FormNavigation } from '@ea11y-apps/scanner/components/form-navigation';
@@ -8,7 +9,6 @@ import {
 	focusOnElement,
 	removeExistingFocus,
 } from '@ea11y-apps/scanner/utils/focus-on-element';
-import { useEffect, useState } from '@wordpress/element';
 
 export const ColorContrastLayout = () => {
 	const { sortedViolations, isResolved } = useScannerWizardContext();

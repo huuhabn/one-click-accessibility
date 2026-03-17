@@ -3,13 +3,13 @@ import Button from '@elementor/ui/Button';
 import Grid from '@elementor/ui/Grid';
 import Typography from '@elementor/ui/Typography';
 import { styled } from '@elementor/ui/styles';
+import { useState } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
+import { addQueryArgs } from '@wordpress/url';
 import { useModal } from '@ea11y/hooks';
 import ConfirmDialog from '@ea11y-apps/global/components/confirm-dialog';
 import { ONE_MISMATCH_URL } from '@ea11y-apps/global/constants';
 import { useToastNotification } from '@ea11y-apps/global/hooks';
-import { useState } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
-import { addQueryArgs } from '@wordpress/url';
 import APISettings from '../../api';
 import { usePluginSettingsContext } from '../../contexts/plugin-settings';
 

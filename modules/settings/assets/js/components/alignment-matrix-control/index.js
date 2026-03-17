@@ -7,9 +7,9 @@ import Radio from '@elementor/ui/Radio';
 import RadioGroup from '@elementor/ui/RadioGroup';
 import Tooltip from '@elementor/ui/Tooltip';
 import Typography from '@elementor/ui/Typography';
+import { __ } from '@wordpress/i18n';
 import { useIconPosition } from '@ea11y/hooks';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
-import { __ } from '@wordpress/i18n';
 
 const AlignmentMatrixControl = ({ mode }) => {
 	const { iconPosition, updateIconPosition } = useIconPosition();

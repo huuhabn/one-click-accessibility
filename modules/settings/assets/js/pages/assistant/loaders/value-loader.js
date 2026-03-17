@@ -1,6 +1,6 @@
 import Box from '@elementor/ui/Box';
-import ContentLoader from 'react-content-loader';
 import { memo } from '@wordpress/element';
+import ContentLoader from 'react-content-loader';
 import { SKELETON_OPTIONS } from '../../../constants';
 
 const Skeleton = memo(() => {

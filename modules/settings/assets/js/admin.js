@@ -1,5 +1,5 @@
-import { SettingsProvider, NotificationsProvider } from '@ea11y/hooks';
 import { StrictMode, Fragment, createRoot } from '@wordpress/element';
+import { SettingsProvider, NotificationsProvider } from '@ea11y/hooks';
 import App from './app';
 import { AnalyticsContextProvider } from './contexts/analytics-context';
 import { PluginSettingsProvider } from './contexts/plugin-settings';

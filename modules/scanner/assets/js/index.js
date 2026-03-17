@@ -1,6 +1,8 @@
 import { createTheme, ThemeProvider } from '@elementor/ui/styles';
 import createCache from '@emotion/cache';
 import { CacheProvider } from '@emotion/react';
+import { createRoot, Fragment, StrictMode } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import { prefixer } from 'stylis';
 import rtlPlugin from 'stylis-plugin-rtl';
 import { NotificationsProvider } from '@ea11y-apps/global/hooks/use-notifications';
@@ -19,8 +21,6 @@ import { HeadingStructureContextProvider } from '@ea11y-apps/scanner/context/hea
 import ScannerWizardContextProvider from '@ea11y-apps/scanner/context/scanner-wizard-context';
 import { TabsContextProvider } from '@ea11y-apps/scanner/context/tabs-context';
 import { closeWidget } from '@ea11y-apps/scanner/utils/close-widget';
-import { createRoot, Fragment, StrictMode } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 
 window.addEventListener('load', () => {
 	const params = new URLSearchParams(window.location.search);

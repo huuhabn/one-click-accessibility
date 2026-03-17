@@ -11,13 +11,13 @@ import FormLabel from '@elementor/ui/FormLabel';
 import TextField from '@elementor/ui/TextField';
 import Typography from '@elementor/ui/Typography';
 import { styled } from '@elementor/ui/styles';
+import { useState } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import { AlertError, HtmlToTypography } from '@ea11y/components';
 import Button from '@ea11y/components/button';
 import { useSettings, useStorage } from '@ea11y/hooks';
 import { useToastNotification } from '@ea11y-apps/global/hooks';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
-import { useState } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 import APISettings from '../../api';
 import { Statement } from '../../helpers/accessibility-statement';
 import {

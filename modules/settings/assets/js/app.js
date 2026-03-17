@@ -7,6 +7,8 @@ import Box from '@elementor/ui/Box';
 import DirectionProvider from '@elementor/ui/DirectionProvider';
 import Grid from '@elementor/ui/Grid';
 import { styled, ThemeProvider } from '@elementor/ui/styles';
+import { lazy, Suspense, useEffect } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import {
 	useNotificationSettings,
 	useSavedSettings,
@@ -15,8 +17,6 @@ import {
 import { QuotaNotices, Sidebar } from '@ea11y/layouts';
 import Notifications from '@ea11y-apps/global/components/notifications';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
-import { lazy, Suspense, useEffect } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 import { MenuItems } from './components/sidebar-menu/menu';
 import { usePluginSettingsContext } from './contexts/plugin-settings';
 import PageContent from './page-content';

@@ -50,15 +50,20 @@
     ],
     "import/newline-after-import": ["error", {
       "count": 1
-    }]
+    }],
+    "import/no-unresolved": [
+      2,
+      { "ignore": ["\\.png$"] }
+    ]
   },
   "settings": {
     "import/resolver": {
       "node": {
-        "paths": ["node_modules"]
+        "paths": ["node_modules"],
+        "extensions": [".js", ".jsx", ".png"]
       },
       "webpack": {
-        "config": "webpack.config.js"
+        "config": "./webpack.config.js"
       }
     }
   },

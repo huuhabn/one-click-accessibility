@@ -1,11 +1,11 @@
 import Box from '@elementor/ui/Box';
 import Typography from '@elementor/ui/Typography';
 import { styled } from '@elementor/ui/styles';
+import { __ } from '@wordpress/i18n';
+import { addQueryArgs } from '@wordpress/url';
 import Button from '@ea11y/components/button';
 import { AccessibilityAssistantDashboardIcon } from '@ea11y/icons';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
-import { __ } from '@wordpress/i18n';
-import { addQueryArgs } from '@wordpress/url';
 import NumberOneIcon from './icons/number-one-icon';
 import NumberThreeIcon from './icons/number-three-icon';
 import NumberTwoIcon from './icons/number-two-icon';

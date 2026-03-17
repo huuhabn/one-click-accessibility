@@ -1,8 +1,8 @@
 <?php
 
-namespace EA11y\Modules\Remediation\Database;
+namespace WpCyberNext\Modules\Remediation\Database;
 
-use EA11y\Classes\Database\{Database_Constants, Table};
+use WpCyberNext\Database\{Constants, Table};
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly
@@ -25,48 +25,48 @@ class Global_Remediation_Relationship_Table extends Table {
 	public static function get_columns(): array {
 		return [
 			self::ID => [
-				'type' => Database_Constants::get_col_type( Database_Constants::INT, 11 ),
-				'flags' => Database_Constants::build_flags_string( [
-					Database_Constants::UNSIGNED,
-					Database_Constants::NOT_NULL,
-					Database_Constants::AUTO_INCREMENT,
+				'type' => Constants::get_col_type( Constants::INT, 11 ),
+				'flags' => Constants::build_flags_string( [
+					Constants::UNSIGNED,
+					Constants::NOT_NULL,
+					Constants::AUTO_INCREMENT,
 				] ),
-				'key' => Database_Constants::get_primary_key_string( self::ID ),
+				'key' => Constants::get_primary_key_string( self::ID ),
 			],
 			self::PAGE_URL => [
-				'type' => Database_Constants::get_col_type( Database_Constants::VARCHAR, 2048 ),
-				'flags' => Database_Constants::build_flags_string( [
-					Database_Constants::DEFAULT,
+				'type' => Constants::get_col_type( Constants::VARCHAR, 2048 ),
+				'flags' => Constants::build_flags_string( [
+					Constants::DEFAULT,
 					'\'\'',
 				] ),
-				'key' => Database_Constants::build_key_string( Database_Constants::KEY, self::PAGE_URL ),
+				'key' => Constants::build_key_string( Constants::KEY, self::PAGE_URL ),
 			],
 			self::REMEDIATION_ID => [
-				'type' => Database_Constants::get_col_type( Database_Constants::INT, 11 ),
-				'flags' => Database_Constants::build_flags_string( [
-					Database_Constants::NOT_NULL,
+				'type' => Constants::get_col_type( Constants::INT, 11 ),
+				'flags' => Constants::build_flags_string( [
+					Constants::NOT_NULL,
 				] ),
-				'key' => Database_Constants::build_key_string( Database_Constants::KEY, self::REMEDIATION_ID ),
+				'key' => Constants::build_key_string( Constants::KEY, self::REMEDIATION_ID ),
 			],
 			self::ACTIVE => [
-				'type' => Database_Constants::get_col_type( Database_Constants::BOOLEAN ),
+				'type' => Constants::get_col_type( Constants::BOOLEAN ),
 			],
 			self::CREATED_AT => [
-				'type' => Database_Constants::get_col_type( Database_Constants::DATETIME ),
-				'flags' => Database_Constants::build_flags_string( [
-					Database_Constants::NOT_NULL,
-					Database_Constants::DEFAULT,
-					Database_Constants::CURRENT_TIMESTAMP,
+				'type' => Constants::get_col_type( Constants::DATETIME ),
+				'flags' => Constants::build_flags_string( [
+					Constants::NOT_NULL,
+					Constants::DEFAULT,
+					Constants::CURRENT_TIMESTAMP,
 				] ),
 			],
 			self::UPDATED_AT => [
-				'type' => Database_Constants::get_col_type( Database_Constants::DATETIME ),
-				'flags' => Database_Constants::build_flags_string( [
-					Database_Constants::NOT_NULL,
-					Database_Constants::DEFAULT,
-					Database_Constants::CURRENT_TIMESTAMP,
-					Database_Constants::ON_UPDATE,
-					Database_Constants::CURRENT_TIMESTAMP,
+				'type' => Constants::get_col_type( Constants::DATETIME ),
+				'flags' => Constants::build_flags_string( [
+					Constants::NOT_NULL,
+					Constants::DEFAULT,
+					Constants::CURRENT_TIMESTAMP,
+					Constants::ON_UPDATE,
+					Constants::CURRENT_TIMESTAMP,
 				] ),
 			],
 		];

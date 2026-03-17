@@ -8,6 +8,8 @@ import Menu from '@elementor/ui/Menu';
 import MenuItem from '@elementor/ui/MenuItem';
 import MenuItemIcon from '@elementor/ui/MenuItemIcon';
 import MenuItemText from '@elementor/ui/MenuItemText';
+import { useRef, useState } from '@wordpress/element';
+import { __, sprintf } from '@wordpress/i18n';
 import PropTypes from 'prop-types';
 import { BLOCK_TITLES } from '@ea11y-apps/global/constants';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
@@ -19,8 +21,6 @@ import {
 import { useScannerWizardContext } from '@ea11y-apps/scanner/context/scanner-wizard-context';
 import { useGlobalManageActions } from '@ea11y-apps/scanner/hooks/use-global-manage-actions';
 import { StyledBanIcon } from '@ea11y-apps/scanner/styles/app.styles';
-import { useRef, useState } from '@wordpress/element';
-import { __, sprintf } from '@wordpress/i18n';
 
 export const GlobalButtonMenu = ({ group }) => {
 	const { sortedGlobalRemediation } = useScannerWizardContext();

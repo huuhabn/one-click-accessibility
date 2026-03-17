@@ -1,12 +1,12 @@
 <?php
 
-namespace EA11y\Modules\Remediation\Rest;
+namespace WpCyberNext\Modules\Remediation\Rest;
 
-use EA11y\Modules\Remediation\Classes\Route_Base;
-use EA11y\Modules\Remediation\Database\Global_Remediation_Relationship_Entry;
-use EA11y\Modules\Remediation\Database\Page_Entry;
-use EA11y\Modules\Remediation\Database\Remediation_Entry;
-use EA11y\Modules\Remediation\Database\Remediation_Table;
+use WpCyberNext\Modules\Remediation\Classes\RouteBase;
+use WpCyberNext\Modules\Remediation\Database\Global_Remediation_Relationship_Entry;
+use WpCyberNext\Modules\Remediation\Database\Page_Entry;
+use WpCyberNext\Modules\Remediation\Database\Remediation_Entry;
+use WpCyberNext\Modules\Remediation\Database\Remediation_Table;
 use Throwable;
 use WP_Error;
 use WP_REST_Response;
@@ -15,7 +15,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly
 }
 
-class Global_Items_Group extends Route_Base {
+class Global_Items_Group extends RouteBase {
 	public string $path = 'global-items-group';
 
 	public function get_methods(): array {

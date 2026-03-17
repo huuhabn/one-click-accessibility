@@ -5,6 +5,9 @@ import DialogContent from '@elementor/ui/DialogContent';
 import DialogHeader from '@elementor/ui/DialogHeader';
 import DialogTitle from '@elementor/ui/DialogTitle';
 import Divider from '@elementor/ui/Divider';
+import { speak } from '@wordpress/a11y';
+import { useState, useCallback, useRef, useMemo } from '@wordpress/element';
+import { __, sprintf } from '@wordpress/i18n';
 import { FocusTrap } from 'focus-trap-react';
 import PropTypes from 'prop-types';
 import { useToastNotification } from '@ea11y-apps/global/hooks';
@@ -20,9 +23,6 @@ import { useScannerWizardContext } from '@ea11y-apps/scanner/context/scanner-wiz
 import usePreventAriaHidden from '@ea11y-apps/scanner/hooks/use-prevent-aria-hidden';
 import WandIcon from '@ea11y-apps/scanner/icons/wand-icon';
 import { submitAltTextRemediation } from '@ea11y-apps/scanner/utils/submit-alt-text';
-import { speak } from '@wordpress/a11y';
-import { useState, useCallback, useRef, useMemo } from '@wordpress/element';
-import { __, sprintf } from '@wordpress/i18n';
 
 const BulkAltTextManager = ({ open, close }) => {
 	usePreventAriaHidden(open);

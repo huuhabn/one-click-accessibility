@@ -1,8 +1,8 @@
-import { useStorage } from '@ea11y-apps/global/hooks';
-import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 import { useState, createContext, useContext } from '@wordpress/element';
 import { escapeHTML } from '@wordpress/escape-html';
 import { __ } from '@wordpress/i18n';
+import { useStorage } from '@ea11y-apps/global/hooks';
+import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 import APIReview from '../api';
 
 /**

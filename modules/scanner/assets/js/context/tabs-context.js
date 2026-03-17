@@ -1,10 +1,10 @@
 import useTabs from '@elementor/ui/useTabs';
+import { createContext, useContext } from '@wordpress/element';
 import PropTypes from 'prop-types';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 import { BLOCKS } from '@ea11y-apps/scanner/constants';
 import { useScannerWizardContext } from '@ea11y-apps/scanner/context/scanner-wizard-context';
 import { getInitialTab } from '@ea11y-apps/scanner/utils/get-initial-tab';
-import { createContext, useContext } from '@wordpress/element';
 
 export const TabsContext = createContext({});
 

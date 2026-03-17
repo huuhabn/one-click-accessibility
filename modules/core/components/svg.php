@@ -1,8 +1,8 @@
 <?php
 
-namespace EA11y\Modules\Core\Components;
+namespace WpCyberNext\Modules\Core\Components;
 
-use EA11y\Modules\Core\Classes\Svg_Sanitizer;
+use WpCyberNext\Modules\Core\Classes\SvgSanitizer;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly.
@@ -11,7 +11,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * Class Svg
  * @since 3.3.0
- * @package EA11y\Modules\Core\Svg
+ * @package WpCyberNext\Modules\Core\Svg
  */
 class Svg {
 	const UNFILTERED_FILE_UPLOADS_KEY = 'ea11y_unfiltered_files_upload';

@@ -1,7 +1,7 @@
 import Chip from '@elementor/ui/Chip';
+import { __ } from '@wordpress/i18n';
 import PropTypes from 'prop-types';
 import { BLOCKS } from '@ea11y-apps/scanner/constants';
-import { __ } from '@wordpress/i18n';
 
 export const ResolveChip = ({ block }) =>
 	block === BLOCKS.altText ? (

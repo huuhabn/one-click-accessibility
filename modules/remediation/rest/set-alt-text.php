@@ -1,8 +1,8 @@
 <?php
 
-namespace EA11y\Modules\Remediation\Rest;
+namespace WpCyberNext\Modules\Remediation\Rest;
 
-use EA11y\Modules\Remediation\Classes\Route_Base;
+use WpCyberNext\Modules\Remediation\Classes\RouteBase;
 use Throwable;
 use WP_Error;
 use WP_REST_Response;
@@ -11,7 +11,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly
 }
 
-class Set_Alt_Text extends Route_Base {
+class Set_Alt_Text extends RouteBase {
 	const ALT_TEXT_META_KEY = '_wp_attachment_image_alt';
 	public string $path = 'set-alt-text';
 

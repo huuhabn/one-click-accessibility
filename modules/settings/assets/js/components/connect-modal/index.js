@@ -6,12 +6,12 @@ import ListItemText from '@elementor/ui/ListItemText';
 import Modal from '@elementor/ui/Modal';
 import Typography from '@elementor/ui/Typography';
 import { styled } from '@elementor/ui/styles';
+import { __ } from '@wordpress/i18n';
 import Button from '@ea11y/components/button';
 import ConnectModalCheckIcon from '@ea11y/components/connect-modal/check-icon';
 import { useModal } from '@ea11y/hooks';
 import { ConnectModalIcon } from '@ea11y/icons';
 import { useAuth } from '@ea11y-apps/global/hooks/use-auth';
-import { __ } from '@wordpress/i18n';
 
 const StyledGrid = styled(Grid)`
 	display: flex;

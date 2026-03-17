@@ -6,8 +6,8 @@ import {
 	bindTrigger,
 	usePopupState,
 } from '@elementor/ui/usePopupState';
-import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 import { __ } from '@wordpress/i18n';
+import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 import { HelpPopupMenu } from './popup-menu';
 
 const HelpMenu = () => {

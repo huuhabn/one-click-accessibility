@@ -1,10 +1,10 @@
+import { speak } from '@wordpress/a11y';
+import { useEffect, useMemo } from '@wordpress/element';
+import { __, sprintf } from '@wordpress/i18n';
 import { mixpanelEvents } from '@ea11y-apps/global/services/mixpanel/mixpanel-events';
 import { mixpanelService } from '@ea11y-apps/global/services/mixpanel/mixpanel-service';
 import { useBulkGeneration } from '@ea11y-apps/scanner/context/bulk-generation-context';
 import { useScannerWizardContext } from '@ea11y-apps/scanner/context/scanner-wizard-context';
-import { speak } from '@wordpress/a11y';
-import { useEffect, useMemo } from '@wordpress/element';
-import { __, sprintf } from '@wordpress/i18n';
 
 export const useProgressBarLogic = (onGeneratingChange) => {
 	const { sortedViolations, altTextData, setAltTextData, isManage } =

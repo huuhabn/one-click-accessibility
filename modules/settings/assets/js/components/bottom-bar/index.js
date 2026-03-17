@@ -1,10 +1,10 @@
 import Box from '@elementor/ui/Box';
 import { styled } from '@elementor/ui/styles';
+import { __ } from '@wordpress/i18n';
 import Button from '@ea11y/components/button';
 import { useSettings, useStorage } from '@ea11y/hooks';
 import { useToastNotification } from '@ea11y-apps/global/hooks';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
-import { __ } from '@wordpress/i18n';
 
 const BottomBar = () => {
 	const {

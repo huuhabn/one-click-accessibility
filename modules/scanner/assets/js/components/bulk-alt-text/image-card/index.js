@@ -1,11 +1,11 @@
 import CardContent from '@elementor/ui/CardContent';
 import Grid from '@elementor/ui/Grid';
-import PropTypes from 'prop-types';
-import { ImagePreview } from '@ea11y-apps/scanner/components/alt-text-form/image-preview';
-import { useAltTextForm } from '@ea11y-apps/scanner/hooks/use-alt-text-form';
 import { speak } from '@wordpress/a11y';
 import { memo } from '@wordpress/element';
 import { __, sprintf } from '@wordpress/i18n';
+import PropTypes from 'prop-types';
+import { ImagePreview } from '@ea11y-apps/scanner/components/alt-text-form/image-preview';
+import { useAltTextForm } from '@ea11y-apps/scanner/hooks/use-alt-text-form';
 import AltTextInput from './alt-text-input';
 import CardSelectionIndicator from './card-selection-indicator';
 import DecorativeCheckbox from './decorative-checkbox';

@@ -1,8 +1,8 @@
 import Box from '@elementor/ui/Box';
 import Typography from '@elementor/ui/Typography';
 import { styled } from '@elementor/ui/styles';
-import { AccessibilityAssistantNoResultsIcon } from '@ea11y/icons';
 import { __ } from '@wordpress/i18n';
+import { AccessibilityAssistantNoResultsIcon } from '@ea11y/icons';
 import { useAccessibilityAssistantContext } from '../../contexts/accessibility-assistant-context';
 
 const AccessibilityAssistantNoResultsState = () => {

@@ -1,8 +1,8 @@
 <?php
 
-namespace EA11y\Modules\Analytics\Components;
+namespace WpCyberNext\Modules\Analytics\Components;
 
-use EA11y\Modules\Analytics\Database\Analytics_Entry;
+use WpCyberNext\Modules\Analytics\Database\Analytics_Entry;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly

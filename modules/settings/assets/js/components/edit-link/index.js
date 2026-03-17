@@ -1,9 +1,9 @@
 import EditIcon from '@elementor/icons/EditIcon';
 import IconButton from '@elementor/ui/IconButton';
 import Tooltip from '@elementor/ui/Tooltip';
-import { useSettings } from '@ea11y/hooks';
 import { __ } from '@wordpress/i18n';
 import { addQueryArgs } from '@wordpress/url';
+import { useSettings } from '@ea11y/hooks';
 import { openLink } from '../../utils';
 
 const EditLink = () => {

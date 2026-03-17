@@ -2,7 +2,7 @@ import headingHierarchyCheck from './heading-hierarchy-check';
 import missingH1Check from './missing-h1-check';
 import singleH1Check from './single-h1-check';
 
-export const EA11Y_RULES = Object.freeze({
+export const WP_CYBERNEXT_RULES = Object.freeze({
 	MISSING_H1_TAG: 'missing_h1_check',
 	REDUNDANT_H1_TAGS: 'single_h1_check',
 	INCORRECT_HEADING_HIERARCHY: 'heading_hierarchy_check',

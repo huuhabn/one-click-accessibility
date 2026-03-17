@@ -3,6 +3,7 @@ import Box from '@elementor/ui/Box';
 import IconButton from '@elementor/ui/IconButton';
 import Paper from '@elementor/ui/Paper';
 import { styled } from '@elementor/ui/styles';
+import { __ } from '@wordpress/i18n';
 import { APIScanner } from '@ea11y-apps/scanner/api/APIScanner';
 import { DropdownMenu } from '@ea11y-apps/scanner/components/header/dropdown-menu';
 import AppTitle from '@ea11y-apps/scanner/components/header/title/app-title';
@@ -10,7 +11,6 @@ import { ROOT_ID } from '@ea11y-apps/scanner/constants';
 import { useScannerWizardContext } from '@ea11y-apps/scanner/context/scanner-wizard-context';
 import { StyledHeaderContent } from '@ea11y-apps/scanner/styles/app.styles';
 import { closeWidget } from '@ea11y-apps/scanner/utils/close-widget';
-import { __ } from '@wordpress/i18n';
 
 const AppHeader = () => {
 	const { isChanged } = useScannerWizardContext();

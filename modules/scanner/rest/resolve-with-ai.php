@@ -1,9 +1,9 @@
 <?php
 
-namespace EA11y\Modules\Scanner\Rest;
+namespace WpCyberNext\Modules\Scanner\Rest;
 
-use EA11y\Classes\Utils as Global_Utils;
-use EA11y\Modules\Scanner\Classes\Route_Base;
+use WpCyberNext\Utils as Global_Utils;
+use WpCyberNext\Modules\Scanner\Classes\RouteBase;
 use Throwable;
 use WP_Error;
 use WP_REST_Response;
@@ -12,7 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly
 }
 
-class Resolve_With_AI extends Route_Base {
+class Resolve_With_AI extends RouteBase {
 	public string $path = 'resolve-with-ai';
 
 	public function get_methods(): array {

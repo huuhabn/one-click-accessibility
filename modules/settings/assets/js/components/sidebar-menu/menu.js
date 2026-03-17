@@ -1,5 +1,6 @@
 import PagesIcon from '@elementor/icons/PagesIcon';
 import SearchResultsTemplateIcon from '@elementor/icons/SearchResultsTemplateIcon';
+import { __ } from '@wordpress/i18n';
 import { WidgetIcon } from '@ea11y/icons';
 import {
 	AccessibilityAssistant,
@@ -8,7 +9,6 @@ import {
 	IconSettings,
 	Menu,
 } from '@ea11y/pages';
-import { __ } from '@wordpress/i18n';
 import { AccessibilityAssistantContextProvider } from '../../contexts/accessibility-assistant-context';
 import AccessibilityStatementTooltip from './tooltips/accessibility-statement';
 import AnalyticsTooltip from './tooltips/analytics';

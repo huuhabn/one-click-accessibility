@@ -1,7 +1,7 @@
+import { createContext, useContext } from '@wordpress/element';
 import useScannerWizardActions from '@ea11y-apps/scanner/hooks/scanner-context/useScannerWizardActions';
 import useScannerWizardEffects from '@ea11y-apps/scanner/hooks/scanner-context/useScannerWizardEffects';
 import useScannerWizardState from '@ea11y-apps/scanner/hooks/scanner-context/useScannerWizardState';
-import { createContext, useContext } from '@wordpress/element';
 
 export const ScannerWizardContext = createContext(null);
 

@@ -1,3 +1,4 @@
+import { useEffect, useRef, useState } from '@wordpress/element';
 import getXPath from 'get-xpath';
 import PropTypes from 'prop-types';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
@@ -20,7 +21,6 @@ import {
 import { getElementByXPath } from '@ea11y-apps/scanner/utils/get-element-by-xpath';
 import { getElementCSSSelector } from '@ea11y-apps/scanner/utils/get-element-css-selector';
 import { getOuterHtmlByXpath } from '@ea11y-apps/scanner/utils/get-outer-html-by-xpath';
-import { useEffect, useRef, useState } from '@wordpress/element';
 
 export const useColorContrastForm = ({ item, current, setCurrent }) => {
 	const {

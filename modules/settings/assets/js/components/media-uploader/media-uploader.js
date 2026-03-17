@@ -1,10 +1,10 @@
 import UploadIcon from '@elementor/icons/UploadIcon';
 import Button from '@elementor/ui/Button';
+import { useEffect, useState } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import { ConfirmDialog } from '@ea11y/components';
 import { useIconDesign, useStorage } from '@ea11y/hooks';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
-import { useEffect, useState } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 import API from '../../api';
 import { usePluginSettingsContext } from '../../contexts/plugin-settings';
 import MediaUploadCheck from './media-upload-check';

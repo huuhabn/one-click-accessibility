@@ -11,10 +11,10 @@ import {
 	bindTrigger,
 	usePopupState,
 } from '@elementor/ui/usePopupState';
-import { useIconPosition } from '@ea11y/hooks';
-import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 import { useState } from '@wordpress/element';
 import { __, sprintf } from '@wordpress/i18n';
+import { useIconPosition } from '@ea11y/hooks';
+import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 
 const units = ['PX', 'REM', 'EM'];
 

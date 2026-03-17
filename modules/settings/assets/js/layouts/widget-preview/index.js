@@ -3,9 +3,9 @@ import CardContent from '@elementor/ui/CardContent';
 import CardHeader from '@elementor/ui/CardHeader';
 import Typography from '@elementor/ui/Typography';
 import { styled } from '@elementor/ui/styles';
-import { WidgetLoader } from '@ea11y/components';
 import { useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';
+import { WidgetLoader } from '@ea11y/components';
 import { WIDGET_PREVIEW_ID } from '../../constants';
 import WidgetPreviewSkeleton from './preview-skeleton';
 

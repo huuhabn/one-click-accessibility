@@ -5,14 +5,14 @@ import Button from '@elementor/ui/Button';
 import Divider from '@elementor/ui/Divider';
 import IconButton from '@elementor/ui/IconButton';
 import Tooltip from '@elementor/ui/Tooltip';
+import { useState } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import PropTypes from 'prop-types';
 import { SetGlobal } from '@ea11y-apps/scanner/components/manage-footer-actions/page/set-global';
 import { DeletePageRemediationModal } from '@ea11y-apps/scanner/components/remediation-confirmation-modal';
 import { useManageActions } from '@ea11y-apps/scanner/hooks/use-manage-actions';
 import { StyledBanIcon } from '@ea11y-apps/scanner/styles/app.styles';
 import { remediationItem } from '@ea11y-apps/scanner/types/remediation-item';
-import { useState } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 
 const ManagePageActions = ({ item, isActive }) => {
 	const { activeRequest, deleteRemediation, updateRemediation } =

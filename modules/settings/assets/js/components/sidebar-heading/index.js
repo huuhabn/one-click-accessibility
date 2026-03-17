@@ -1,8 +1,8 @@
 import ElementorAccessibilityIcon from '@elementor/icons/ElementorAccessibilityIcon';
 import Typography from '@elementor/ui/Typography';
 import { styled } from '@elementor/ui/styles';
-import { useSettings } from '@ea11y/hooks';
 import { __ } from '@wordpress/i18n';
+import { useSettings } from '@ea11y/hooks';
 
 const SidebarHeading = () => {
 	const { openSidebar } = useSettings();

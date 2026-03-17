@@ -1,7 +1,7 @@
 import Button from '@elementor/ui/Button';
 import Grid from '@elementor/ui/Grid';
-import PropTypes from 'prop-types';
 import { __ } from '@wordpress/i18n';
+import PropTypes from 'prop-types';
 
 const CardActionButtons = ({ onSave, onCancel, altText }) => {
 	return (

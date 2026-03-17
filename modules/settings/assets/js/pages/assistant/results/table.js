@@ -13,6 +13,9 @@ import TableRow from '@elementor/ui/TableRow';
 import Tooltip from '@elementor/ui/Tooltip';
 import Typography from '@elementor/ui/Typography';
 import { styled } from '@elementor/ui/styles';
+import { dateI18n } from '@wordpress/date';
+import { forwardRef, Fragment, useState } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import PropTypes from 'prop-types';
 import Button from '@ea11y/components/button';
 import VisuallyHidden from '@ea11y/components/visually-hidden';
@@ -23,9 +26,6 @@ import AccessibilityAssistantResultsPagination from '@ea11y/pages/assistant/resu
 import AccessibilityAssistantResultsTableProgressChip from '@ea11y/pages/assistant/results/progress-chip';
 import AccessibilityAssistantTooltip from '@ea11y/pages/assistant/tooltip';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
-import { dateI18n } from '@wordpress/date';
-import { forwardRef, Fragment, useState } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 
 const AccessibilityAssistantResultsTable = ({ scannerResults, loading }) => {
 	const [openRows, setOpenRows] = useState({});

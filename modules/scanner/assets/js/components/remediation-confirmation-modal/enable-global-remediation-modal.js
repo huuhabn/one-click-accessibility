@@ -1,8 +1,8 @@
 import InfoCircleFilledIcon from '@elementor/icons/InfoCircleFilledIcon';
 import Typography from '@elementor/ui/Typography';
+import { __, sprintf } from '@wordpress/i18n';
 import PropTypes from 'prop-types';
 import ConfirmDialog from '@ea11y-apps/global/components/confirm-dialog';
-import { __, sprintf } from '@wordpress/i18n';
 
 const EnableGlobalRemediationModal = ({
 	open,

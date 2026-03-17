@@ -1,6 +1,6 @@
 <?php
 
-namespace EA11y\Modules\Scanner\Components;
+namespace WpCyberNext\Modules\Scanner\Components;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly.

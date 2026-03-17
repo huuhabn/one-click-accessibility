@@ -8,10 +8,10 @@ import ListItemText from '@elementor/ui/ListItemText';
 import Rotate from '@elementor/ui/Rotate';
 import Tooltip from '@elementor/ui/Tooltip';
 import { styled } from '@elementor/ui/styles';
+import { useRef, useState } from '@wordpress/element';
 import { useSettings } from '@ea11y/hooks';
 import CrownFilled from '@ea11y-apps/global/icons/crown-filled';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
-import { useRef, useState } from '@wordpress/element';
 import { usePluginSettingsContext } from '../../contexts/plugin-settings';
 
 const SidebarMenuItem = ({ keyName, item }) => {

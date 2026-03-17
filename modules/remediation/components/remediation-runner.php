@@ -1,13 +1,13 @@
 <?php
 
-namespace EA11y\Modules\Remediation\Components;
+namespace WpCyberNext\Modules\Remediation\Components;
 
 use DOMDocument;
-use EA11y\Classes\Logger;
-use EA11y\Modules\Remediation\Classes\Utils;
-use EA11y\Modules\Remediation\Database\Page_Entry;
-use EA11y\Modules\Remediation\Database\Page_Table;
-use EA11y\Modules\Remediation\Database\Remediation_Entry;
+use WpCyberNext\Logger;
+use WpCyberNext\Modules\Remediation\Classes\Utils;
+use WpCyberNext\Modules\Remediation\Database\Page_Entry;
+use WpCyberNext\Modules\Remediation\Database\Page_Table;
+use WpCyberNext\Modules\Remediation\Database\Remediation_Entry;
 use Throwable;
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -266,7 +266,7 @@ class Remediation_Runner {
 			// Create a new <script> element for the module.js
 			$module_script = $dom->createElement( 'script' );
 			$module_script->setAttribute( 'type', 'text/javascript' ); // Optional: specify the type
-			$module_script->setAttribute( 'src', \EA11Y_ASSETS_URL . 'build/remediation-module.js' ); // Set the script source
+			$module_script->setAttribute( 'src', \WP_CYBERNEXT_ASSETS_URL . 'build/remediation-module.js' ); // Set the script source
 
 			// Append the <script> elements to the <head> section
 			$head = $dom->getElementsByTagName( 'head' )->item( 0 );

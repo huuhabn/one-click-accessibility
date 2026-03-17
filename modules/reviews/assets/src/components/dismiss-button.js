@@ -1,9 +1,9 @@
 import Box from '@elementor/ui/Box';
 import Button from '@elementor/ui/Button';
 import CloseButton from '@elementor/ui/CloseButton';
-import { useStorage } from '@ea11y-apps/global/hooks';
 import { date } from '@wordpress/date';
 import { __ } from '@wordpress/i18n';
+import { useStorage } from '@ea11y-apps/global/hooks';
 import { useSettings } from '../hooks/use-settings';
 
 const DismissButton = ({ variant = 'icon' }) => {

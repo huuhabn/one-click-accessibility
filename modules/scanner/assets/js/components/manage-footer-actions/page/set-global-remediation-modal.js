@@ -1,7 +1,7 @@
 import Typography from '@elementor/ui/Typography';
+import { __ } from '@wordpress/i18n';
 import PropTypes from 'prop-types';
 import ConfirmDialog from '@ea11y-apps/global/components/confirm-dialog';
-import { __ } from '@wordpress/i18n';
 
 export const SetGlobalRemediationModal = ({
 	open,

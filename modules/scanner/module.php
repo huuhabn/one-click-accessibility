@@ -1,23 +1,23 @@
 <?php
 
-namespace EA11y\Modules\Scanner;
+namespace WpCyberNext\Modules\Scanner;
 
-use EA11y\Classes\Module_Base;
-use EA11y\Classes\Utils;
-use EA11y\Modules\Connect\Module as Connect;
-use EA11y\Modules\Remediation\Classes\Utils as Remediation_Utils;
-use EA11y\Modules\Remediation\Database\Page_Entry;
-use EA11y\Modules\Scanner\Database\Scan_Entry;
-use EA11y\Modules\Scanner\Database\Scans_Table;
-use EA11y\Modules\Settings\Classes\Settings;
-use EA11y\Modules\Settings\Module as Settings_Module;
-use EA11y\Modules\Legacy\Module as LegacyModule;
+use WpCyberNext\ModuleBase;
+use WpCyberNext\Utils;
+use WpCyberNext\Modules\Connect\Module as Connect;
+use WpCyberNext\Modules\Remediation\Classes\Utils as Remediation_Utils;
+use WpCyberNext\Modules\Remediation\Database\Page_Entry;
+use WpCyberNext\Modules\Scanner\Database\Scan_Entry;
+use WpCyberNext\Modules\Scanner\Database\Scans_Table;
+use WpCyberNext\Modules\Settings\Classes\Settings;
+use WpCyberNext\Modules\Settings\Module as Settings_Module;
+use WpCyberNext\Modules\Core\Module as LegacyModule;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly.
 }
 
-class Module extends Module_Base {
+class Module extends ModuleBase {
 
 	public function get_name(): string {
 		return 'scanner';
@@ -61,7 +61,7 @@ class Module extends Module_Base {
 		if ( version_compare( get_bloginfo( 'version' ), '6.6', '<' ) ) {
 			wp_register_script(
 				'react-jsx-runtime',
-				EA11Y_ASSETS_URL . 'lib/react-jsx-runtime.js',
+				WP_CYBERNEXT_ASSETS_URL . 'lib/react-jsx-runtime.js',
 				[ 'react' ],
 				'18.3.0',
 				true
@@ -70,9 +70,9 @@ class Module extends Module_Base {
 
 		wp_enqueue_style(
 			'ea11y-scanner-wizard',
-			EA11Y_ASSETS_URL . 'build/ea11y-scanner-wizard.css',
+			WP_CYBERNEXT_ASSETS_URL . 'build/ea11y-scanner-wizard.css',
 			[],
-			EA11Y_VERSION
+			WP_CYBERNEXT_VERSION
 		);
 
 		Utils\Assets::enqueue_app_assets( 'scanner', false );
@@ -110,7 +110,7 @@ class Module extends Module_Base {
 				'planData' => Settings::get( Settings::PLAN_DATA ),
 				'planScope' => Settings::get( Settings::PLAN_SCOPE ),
 				'pluginEnv' => Settings_Module::get_plugin_env(),
-				'pluginVersion' => EA11Y_VERSION,
+				'pluginVersion' => WP_CYBERNEXT_VERSION,
 				'isConnected' => Connect::is_connected(),
 				'isRTL' => is_rtl(),
 				'isDevelopment' => defined( 'SCRIPT_DEBUG' ) && SCRIPT_DEBUG,
@@ -122,9 +122,9 @@ class Module extends Module_Base {
 	public function enqueue_admin_styles() : void {
 		wp_enqueue_style(
 			'ea11y-scanner-admin-style',
-			EA11Y_ASSETS_URL . 'build/ea11y-scanner-admin.css',
+			WP_CYBERNEXT_ASSETS_URL . 'build/ea11y-scanner-admin.css',
 			[],
-			EA11Y_VERSION
+			WP_CYBERNEXT_VERSION
 		);
 	}
 
@@ -145,7 +145,7 @@ class Module extends Module_Base {
 	}
 
 	private static function is_connected_and_enabled(): bool {
-		return Connect::is_connected() && ! \EA11y\Modules\Legacy\Module::is_active();
+		return Connect::is_connected() && ! \WpCyberNext\Modules\Core\Module::is_active();
 	}
 
 

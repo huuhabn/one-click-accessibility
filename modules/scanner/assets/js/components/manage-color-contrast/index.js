@@ -1,5 +1,7 @@
 import Box from '@elementor/ui/Box';
 import Divider from '@elementor/ui/Divider';
+import { useEffect } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import PropTypes from 'prop-types';
 import { ColorData } from '@ea11y-apps/scanner/components/manage-color-contrast/color-data';
 import ManageFooterActions from '@ea11y-apps/scanner/components/manage-footer-actions';
@@ -14,8 +16,6 @@ import {
 	focusOnElement,
 	removeExistingFocus,
 } from '@ea11y-apps/scanner/utils/focus-on-element';
-import { useEffect } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 
 export const ManageColorContrast = ({
 	item,

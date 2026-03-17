@@ -1,8 +1,8 @@
 <?php
 
-namespace EA11y\Modules\Remediation\Components;
+namespace WpCyberNext\Modules\Remediation\Components;
 
-use EA11y\Modules\Remediation\Database\Page_Entry;
+use WpCyberNext\Modules\Remediation\Database\Page_Entry;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly
@@ -15,7 +15,7 @@ class Cache_Cleaner {
 
 
 
-	const EA11Y_CLEAR_POST_CACHE_HOOK = 'ea11y_clear_post_cache';
+	const WP_CYBERNEXT_CLEAR_POST_CACHE_HOOK = 'ea11y_clear_post_cache';
 
 	public static function clear_ally_cache(): void {
 		Page_Entry::clear_all_cache();
@@ -98,7 +98,7 @@ class Cache_Cleaner {
 		add_action( 'litespeed_purged_post', [ self::class, 'clear_ally_post_cache' ] );
 
 		add_filter('litespeed_purge_post_events', function ( $events ) {
-			$events[] = self::EA11Y_CLEAR_POST_CACHE_HOOK;
+			$events[] = self::WP_CYBERNEXT_CLEAR_POST_CACHE_HOOK;
 			return $events;
 		});
 	}

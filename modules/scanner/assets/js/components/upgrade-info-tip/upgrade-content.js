@@ -2,6 +2,8 @@ import XIcon from '@elementor/icons/XIcon';
 import Button from '@elementor/ui/Button';
 import IconButton from '@elementor/ui/IconButton';
 import Typography from '@elementor/ui/Typography';
+import { useEffect } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import PropTypes from 'prop-types';
 import CrownFilled from '@ea11y-apps/global/icons/crown-filled';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
@@ -17,8 +19,6 @@ import {
 	InfotipBox,
 	InfotipFooter,
 } from '@ea11y-apps/scanner/styles/manual-fixes.styles';
-import { useEffect } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 
 export const UpgradeContent = ({
 	closeUpgrade,

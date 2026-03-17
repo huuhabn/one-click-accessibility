@@ -1,9 +1,9 @@
 import LinkIcon from '@elementor/icons/LinkIcon';
 import IconButton from '@elementor/ui/IconButton';
 import Tooltip from '@elementor/ui/Tooltip';
-import clipboardCopy from 'clipboard-copy';
 import { useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';
+import clipboardCopy from 'clipboard-copy';
 
 const CopyLink = ({ content }) => {
 	const [open, setOpen] = useState(false);

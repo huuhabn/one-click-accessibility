@@ -1,9 +1,9 @@
 <?php
 
-namespace EA11y\Modules\Reviews\Classes;
+namespace WpCyberNext\Modules\Reviews\Classes;
 
 use Exception;
-use EA11y\Classes\Services\Client;
+use WpCyberNext\Services\Client;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly

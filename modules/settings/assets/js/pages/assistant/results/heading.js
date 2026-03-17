@@ -13,10 +13,10 @@ import {
 	bindTrigger,
 	usePopupState,
 } from '@elementor/ui/usePopupState';
+import { __ } from '@wordpress/i18n';
 import Button from '@ea11y/components/button';
 import AccessibilityAssistantResultsSearch from '@ea11y/pages/assistant/results/search';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
-import { __ } from '@wordpress/i18n';
 import { useAccessibilityAssistantContext } from '../../../contexts/accessibility-assistant-context';
 
 const AccessibilityAssistantResultsHeading = () => {

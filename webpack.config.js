@@ -1,6 +1,6 @@
 const path = require('path');
-const CssMinimizerPlugin = require('css-minimizer-webpack-plugin');
 const defaultConfig = require('@wordpress/scripts/config/webpack.config');
+const CssMinimizerPlugin = require('css-minimizer-webpack-plugin');
 
 // add your entry points here
 const entryPoints = {
@@ -101,7 +101,7 @@ module.exports = [
 					'modules/scanner/assets/js',
 				),
 			},
-			extensions: ['.js', '.jsx'],
+			extensions: ['.js', '.jsx', '.png'],
 		},
 		optimization: {
 			...defaultConfig.optimization,

@@ -1,5 +1,6 @@
 import Chip from '@elementor/ui/Chip';
 import Typography from '@elementor/ui/Typography';
+import { __ } from '@wordpress/i18n';
 import { ManagementStats } from '@ea11y-apps/scanner/components/header/stats/management-stats';
 import { ScanStats } from '@ea11y-apps/scanner/components/header/stats/scan-stats';
 import Subheader from '@ea11y-apps/scanner/components/header/subheader';
@@ -10,7 +11,6 @@ import {
 	StyledStatsBlock,
 	TitleBox,
 } from '@ea11y-apps/scanner/styles/app.styles';
-import { __ } from '@wordpress/i18n';
 
 const Header = () => {
 	const {

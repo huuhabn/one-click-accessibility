@@ -4,6 +4,8 @@ import Box from '@elementor/ui/Box';
 import Button from '@elementor/ui/Button';
 import Divider from '@elementor/ui/Divider';
 import Typography from '@elementor/ui/Typography';
+import { useEffect, useRef } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import PropTypes from 'prop-types';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 import { rgbOrRgbaToHex } from '@ea11y-apps/global/utils/color-contrast-helpers';
@@ -17,8 +19,6 @@ import { useColorContrastForm } from '@ea11y-apps/scanner/hooks/use-color-contra
 import { StyledBox } from '@ea11y-apps/scanner/styles/app.styles';
 import { scannerItem } from '@ea11y-apps/scanner/types/scanner-item';
 import { checkContrastAA } from '@ea11y-apps/scanner/utils/calc-color-ratio';
-import { useEffect, useRef } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 
 export const ColorContrastForm = ({ item, current, setCurrent, setIsEdit }) => {
 	const { isManage } = useScannerWizardContext();

@@ -1,7 +1,7 @@
 import InfoCircleIcon from '@elementor/icons/InfoCircleIcon';
 import Chip from '@elementor/ui/Chip';
-import PropTypes from 'prop-types';
 import { __ } from '@wordpress/i18n';
+import PropTypes from 'prop-types';
 import AIGenerateButton from './ai-generate-button';
 import CardActionButtons from './card-action-buttons';
 import { StyledTextField } from './styled-components';

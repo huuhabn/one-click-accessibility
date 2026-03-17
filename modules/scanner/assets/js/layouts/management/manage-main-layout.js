@@ -4,6 +4,8 @@ import Button from '@elementor/ui/Button';
 import CardContent from '@elementor/ui/CardContent';
 import Typography from '@elementor/ui/Typography';
 import { styled } from '@elementor/ui/styles';
+import { useState } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import CrownFilled from '@ea11y-apps/global/icons/crown-filled';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 import { getUpgradeLink } from '@ea11y-apps/global/utils/upgrade-link';
@@ -19,8 +21,6 @@ import {
 	UPGRADE_URL,
 } from '@ea11y-apps/scanner/constants';
 import { useScannerWizardContext } from '@ea11y-apps/scanner/context/scanner-wizard-context';
-import { useState } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 
 export const ManageMainLayout = () => {
 	const { remediations, globalRemediations } = useScannerWizardContext();

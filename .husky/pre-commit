@@ -5,15 +5,15 @@ STAGED_CSS_FILES=$(git diff --cached --name-only --diff-filter=ACM | grep -E '\.
 
 # Run JS linting if there are staged JS files
 if [ -n "$STAGED_JS_FILES" ]; then
-  npm run lint:js || exit 1
+  pnpm run lint:js || exit 1
 fi
 
 # Run PHP linting if there are staged PHP files
 if [ -n "$STAGED_PHP_FILES" ]; then
-  npm run lint:php:report || exit 1
+  pnpm run lint:php:report || exit 1
 fi
 
 # Run CSS linting if there are staged CSS files
 if [ -n "$STAGED_CSS_FILES" ]; then
-  npm run lint:css || exit 1
+  pnpm run lint:css || exit 1
 fi

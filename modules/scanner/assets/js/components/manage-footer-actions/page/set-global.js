@@ -1,3 +1,4 @@
+import infotipImageSrc from '@ea11y-apps/scanner/static/global-infotip-image.png';
 import InfoCircleIcon from '@elementor/icons/InfoCircleIcon';
 import WorldIcon from '@elementor/icons/WorldIcon';
 import Box from '@elementor/ui/Box';
@@ -5,6 +6,8 @@ import Button from '@elementor/ui/Button';
 import Infotip from '@elementor/ui/Infotip';
 import Switch from '@elementor/ui/Switch';
 import Typography from '@elementor/ui/Typography';
+import { useState } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import PropTypes from 'prop-types';
 import { ProCrownIcon } from '@ea11y/icons';
 import CrownFilled from '@ea11y-apps/global/icons/crown-filled';
@@ -14,15 +17,12 @@ import { SetGlobalRemediationModal } from '@ea11y-apps/scanner/components/manage
 import { IS_PRO_PLAN, UPGRADE_GLOBAL_URL } from '@ea11y-apps/scanner/constants';
 import { useScannerWizardContext } from '@ea11y-apps/scanner/context/scanner-wizard-context';
 import { useGlobalManageActions } from '@ea11y-apps/scanner/hooks/use-global-manage-actions';
-import infotipImageSrc from '@ea11y-apps/scanner/static/global-infotip-image.png';
 import { StyledProChip } from '@ea11y-apps/scanner/styles/app.styles';
 import {
 	InfotipBox,
 	InfotipImage,
 } from '@ea11y-apps/scanner/styles/manual-fixes.styles';
 import { remediationItem } from '@ea11y-apps/scanner/types/remediation-item';
-import { useState } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 
 export const SetGlobal = ({
 	item,

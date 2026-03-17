@@ -4,11 +4,11 @@ import FormLabel from '@elementor/ui/FormLabel';
 import Grid from '@elementor/ui/Grid';
 import Typography from '@elementor/ui/Typography';
 import { styled } from '@elementor/ui/styles';
+import { __ } from '@wordpress/i18n';
 import { HexColorInput, HexColorPicker } from 'react-colorful';
 import { useDebouncedCallback } from 'use-debounce';
 import { useIconDesign } from '@ea11y/hooks';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
-import { __ } from '@wordpress/i18n';
 import './style.css';
 
 const StyledHexColorInput = styled(HexColorInput)`

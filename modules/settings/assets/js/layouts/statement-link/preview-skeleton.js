@@ -1,8 +1,8 @@
 import Box from '@elementor/ui/Box';
 import { styled } from '@elementor/ui/styles';
+import { memo } from '@wordpress/element';
 import PropTypes from 'prop-types';
 import ContentLoader from 'react-content-loader';
-import { memo } from '@wordpress/element';
 import { SKELETON_OPTIONS } from '../../constants';
 
 const StyledContainer = styled(Box)`

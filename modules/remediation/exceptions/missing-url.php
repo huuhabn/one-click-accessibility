@@ -1,6 +1,6 @@
 <?php
 
-namespace EA11y\Modules\Remediation\Exceptions;
+namespace WpCyberNext\Modules\Remediation\Exceptions;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly

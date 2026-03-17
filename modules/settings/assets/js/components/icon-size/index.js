@@ -2,10 +2,10 @@ import FormControl from '@elementor/ui/FormControl';
 import FormLabel from '@elementor/ui/FormLabel';
 import RadioGroup from '@elementor/ui/RadioGroup';
 import Typography from '@elementor/ui/Typography';
+import { __ } from '@wordpress/i18n';
 import { IconOptionWrapper } from '@ea11y/components';
 import { useIconDesign } from '@ea11y/hooks';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
-import { __ } from '@wordpress/i18n';
 
 const IconSize = (props) => {
 	const { iconDesign, updateIconDesign } = useIconDesign();

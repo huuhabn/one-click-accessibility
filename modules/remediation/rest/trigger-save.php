@@ -1,9 +1,9 @@
 <?php
 
-namespace EA11y\Modules\Remediation\Rest;
+namespace WpCyberNext\Modules\Remediation\Rest;
 
-use EA11y\Modules\Remediation\Classes\Route_Base;
-use EA11y\Modules\Remediation\Classes\Utils;
+use WpCyberNext\Modules\Remediation\Classes\RouteBase;
+use WpCyberNext\Modules\Remediation\Classes\Utils;
 use Throwable;
 use WP_Error;
 use WP_REST_Response;
@@ -12,7 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly
 }
 
-class Trigger_Save extends Route_Base {
+class Trigger_Save extends RouteBase {
 	public string $path = 'trigger-save';
 
 	public function get_methods(): array {

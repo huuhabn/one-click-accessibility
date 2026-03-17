@@ -11,8 +11,8 @@ import FormControlLabel from '@elementor/ui/FormControlLabel';
 import Infotip from '@elementor/ui/Infotip';
 import Switch from '@elementor/ui/Switch';
 import Typography from '@elementor/ui/Typography';
-import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 import { __ } from '@wordpress/i18n';
+import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 import { useAnalyticsContext } from '../../contexts/analytics-context';
 
 export const AnalyticsToggle = () => {

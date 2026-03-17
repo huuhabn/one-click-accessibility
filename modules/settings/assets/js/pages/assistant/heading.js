@@ -4,9 +4,9 @@ import FormLabel from '@elementor/ui/FormLabel';
 import MenuItem from '@elementor/ui/MenuItem';
 import Select from '@elementor/ui/Select';
 import { styled } from '@elementor/ui/styles';
+import { __ } from '@wordpress/i18n';
 import PropTypes from 'prop-types';
 import { StyledTitle } from '@ea11y/pages/pages.styles';
-import { __ } from '@wordpress/i18n';
 
 const AccessibilityAssistantHeading = ({
 	period,

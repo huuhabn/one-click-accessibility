@@ -1,10 +1,10 @@
 import Button from '@elementor/ui/Button';
 import LinearProgress from '@elementor/ui/LinearProgress';
 import Typography from '@elementor/ui/Typography';
+import { __ } from '@wordpress/i18n';
 import PropTypes from 'prop-types';
 import PencilTickIcon from '@ea11y-apps/scanner/icons/pencil-tick-icon';
 import PencilUndoIcon from '@ea11y-apps/scanner/icons/pencil-undo-icon';
-import { __ } from '@wordpress/i18n';
 import GenerateAllButton from './generate-all-button';
 import { StyledMainWrapperGrid, StyledActionsGrid } from './styled-components';
 

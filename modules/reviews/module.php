@@ -1,12 +1,12 @@
 <?php
 
-namespace EA11y\Modules\Reviews;
+namespace WpCyberNext\Modules\Reviews;
 
-use EA11y\Classes\Module_Base;
-use EA11y\Classes\Utils;
-use EA11y\Modules\Settings\Classes\Settings;
-use EA11y\Modules\Settings\Module as SettingsModule;
-use EA11y\Modules\Connect\Module as Connect;
+use WpCyberNext\ModuleBase;
+use WpCyberNext\Utils;
+use WpCyberNext\Modules\Settings\Classes\Settings;
+use WpCyberNext\Modules\Settings\Module as SettingsModule;
+use WpCyberNext\Modules\Connect\Module as Connect;
 use Throwable;
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -16,7 +16,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * Class Module
  */
-class Module extends Module_Base {
+class Module extends ModuleBase {
 
 	const REVIEW_DATA_OPTION = SettingsModule::SETTING_PREFIX . 'review_data';
 
@@ -218,7 +218,7 @@ class Module extends Module_Base {
 	 */
 	public function add_plugin_row_meta( $links, $file ) {
 
-		if ( ! defined( 'EA11Y_BASE' ) || EA11Y_BASE !== $file ) {
+		if ( ! defined( 'WP_CYBERNEXT_BASE' ) || WP_CYBERNEXT_BASE !== $file ) {
 			return $links;
 		}
 

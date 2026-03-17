@@ -6,9 +6,9 @@ import CardContent from '@elementor/ui/CardContent';
 import CardHeader from '@elementor/ui/CardHeader';
 import Infotip from '@elementor/ui/Infotip';
 import Typography from '@elementor/ui/Typography';
-import { useSettings } from '@ea11y/hooks';
 import { useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';
+import { useSettings } from '@ea11y/hooks';
 import { useAnalyticsContext } from '../../../contexts/analytics-context';
 
 const AnalyticsTooltip = () => {

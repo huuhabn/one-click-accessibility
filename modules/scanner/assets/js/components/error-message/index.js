@@ -1,8 +1,8 @@
 import Box from '@elementor/ui/Box';
 import Typography from '@elementor/ui/Typography';
+import { __ } from '@wordpress/i18n';
 import { ErrorImage } from '@ea11y-apps/scanner/images';
 import { StateContainer } from '@ea11y-apps/scanner/styles/app.styles';
-import { __ } from '@wordpress/i18n';
 
 export const ErrorMessage = () => (
 	<StateContainer>

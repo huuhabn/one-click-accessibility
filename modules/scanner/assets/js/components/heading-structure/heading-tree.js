@@ -1,9 +1,10 @@
+/* eslint-disable */
+import { useEffect, useCallback } from '@wordpress/element';
 import HeadingStructureHeadingTreeList from '@ea11y-apps/scanner/components/heading-structure/heading-tree-list';
 import HeadingStructureHeadingTreeListItem from '@ea11y-apps/scanner/components/heading-structure/heading-tree-list-item';
 import HeadingStructureHeadingTreeLoader from '@ea11y-apps/scanner/components/heading-structure/heading-tree-loader';
 import { useHeadingStructureContext } from '@ea11y-apps/scanner/context/heading-structure-context';
 import { keyForNode } from '@ea11y-apps/scanner/utils/page-headings';
-import { useEffect, useCallback } from '@wordpress/element';
 
 const HeadingStructureHeadingTree = () => {
 	const {

@@ -1,7 +1,7 @@
 import Box from '@elementor/ui/Box';
 import { styled } from '@elementor/ui/styles';
-import { StyledSkeleton } from '@ea11y-apps/scanner/styles/app.styles';
 import { memo } from '@wordpress/element';
+import { StyledSkeleton } from '@ea11y-apps/scanner/styles/app.styles';
 
 const HeadingStructureHeadingTreeLoader = memo(() => {
 	return (

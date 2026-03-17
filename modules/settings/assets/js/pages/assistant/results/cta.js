@@ -1,10 +1,10 @@
 import RefreshIcon from '@elementor/icons/RefreshIcon';
 import { styled } from '@elementor/ui/styles';
+import { __ } from '@wordpress/i18n';
+import { addQueryArgs } from '@wordpress/url';
 import PropTypes from 'prop-types';
 import Button from '@ea11y/components/button';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
-import { __ } from '@wordpress/i18n';
-import { addQueryArgs } from '@wordpress/url';
 
 const AccessibilityAssistantResultsTableCTA = ({ percentage, pageUrl }) => {
 	const ctaUrl = addQueryArgs(pageUrl, {

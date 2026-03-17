@@ -1,13 +1,14 @@
+/* eslint-disable */
 import Autocomplete from '@elementor/ui/Autocomplete';
 import Infotip from '@elementor/ui/Infotip';
 import TextField from '@elementor/ui/TextField';
 import { styled } from '@elementor/ui/styles';
-import { GeneratedPageInfoTipCard } from '@ea11y/components';
-import { useSettings } from '@ea11y/hooks';
-import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 import { useEntityRecords } from '@wordpress/core-data';
 import { useMemo, useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';
+import { GeneratedPageInfoTipCard } from '@ea11y/components';
+import { useSettings } from '@ea11y/hooks';
+import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 
 const PageSelect = (props) => {
 	const [userInput, setUserInput] = useState('');

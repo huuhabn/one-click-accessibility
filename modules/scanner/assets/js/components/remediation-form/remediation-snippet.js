@@ -11,6 +11,8 @@ import Chip from '@elementor/ui/Chip';
 import IconButton from '@elementor/ui/IconButton';
 import Tooltip from '@elementor/ui/Tooltip';
 import Typography from '@elementor/ui/Typography';
+import { useState } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 import ManageFooterActions from '@ea11y-apps/scanner/components/manage-footer-actions';
 import { useScannerWizardContext } from '@ea11y-apps/scanner/context/scanner-wizard-context';
@@ -24,8 +26,6 @@ import {
 	StyledSnippet,
 } from '@ea11y-apps/scanner/styles/manual-fixes.styles';
 import { remediationItem } from '@ea11y-apps/scanner/types/remediation-item';
-import { useState } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 
 export const RemediationSnippet = ({ item }) => {
 	const content = JSON.parse(item.content);

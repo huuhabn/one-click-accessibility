@@ -1,12 +1,12 @@
 <?php
 
-namespace EA11y\Modules\Remediation\Rest;
+namespace WpCyberNext\Modules\Remediation\Rest;
 
-use EA11y\Classes\Utils as Global_Utils;
-use EA11y\Modules\Remediation\Classes\Route_Base;
-use EA11y\Modules\Remediation\Database\Page_Entry;
-use EA11y\Modules\Remediation\Database\Page_Table;
-use EA11y\Modules\Settings\Module as Settings_Module;
+use WpCyberNext\Utils as Global_Utils;
+use WpCyberNext\Modules\Remediation\Classes\RouteBase;
+use WpCyberNext\Modules\Remediation\Database\Page_Entry;
+use WpCyberNext\Modules\Remediation\Database\Page_Table;
+use WpCyberNext\Modules\Settings\Module as Settings_Module;
 use Throwable;
 use WP_Error;
 use WP_REST_Response;
@@ -15,7 +15,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly
 }
 
-class Register extends Route_Base {
+class Register extends RouteBase {
 	public string $path = 'register';
 
 	public function get_methods(): array {

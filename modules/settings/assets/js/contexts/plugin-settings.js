@@ -1,4 +1,3 @@
-import { useToastNotification } from '@ea11y-apps/global/hooks';
 import {
 	createContext,
 	useCallback,
@@ -7,6 +6,7 @@ import {
 	useState,
 } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';
+import { useToastNotification } from '@ea11y-apps/global/hooks';
 import APISettings from '../api';
 
 const PluginSettingsContext = createContext({});

@@ -13,6 +13,7 @@ import InputAdornment from '@elementor/ui/InputAdornment';
 import TextField from '@elementor/ui/TextField';
 import Tooltip from '@elementor/ui/Tooltip';
 import Typography from '@elementor/ui/Typography';
+import { __ } from '@wordpress/i18n';
 import PropTypes from 'prop-types';
 import { useToastNotification } from '@ea11y-apps/global/hooks';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
@@ -26,7 +27,6 @@ import { useAltTextForm } from '@ea11y-apps/scanner/hooks/use-alt-text-form';
 import { StyledLabel } from '@ea11y-apps/scanner/styles/alt-text-form.styles';
 import { StyledAlert, StyledBox } from '@ea11y-apps/scanner/styles/app.styles';
 import { scannerItem } from '@ea11y-apps/scanner/types/scanner-item';
-import { __ } from '@wordpress/i18n';
 
 export const AltTextForm = ({ item, current, setCurrent, setIsEdit }) => {
 	const { isManage } = useScannerWizardContext();

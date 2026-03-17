@@ -1,9 +1,9 @@
 import AppBar from '@elementor/ui/AppBar';
 import IconButton from '@elementor/ui/IconButton';
 import Toolbar from '@elementor/ui/Toolbar';
+import { __ } from '@wordpress/i18n';
 import { useSettings } from '@ea11y/hooks';
 import { SquareRoundedChevronsLeft } from '@ea11y/icons';
-import { __ } from '@wordpress/i18n';
 
 const SidebarAppBar = () => {
 	const { openSidebar, setOpenSidebar } = useSettings();

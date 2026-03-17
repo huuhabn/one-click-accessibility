@@ -1,10 +1,10 @@
 <?php
 
-namespace EA11y\Modules\Remediation\Database;
+namespace WpCyberNext\Modules\Remediation\Database;
 
-use EA11y\Classes\Database\Entry;
-use EA11y\Classes\Database\Exceptions\Missing_Table_Exception;
-use EA11y\Modules\Remediation\Exceptions\Missing_URL;
+use WpCyberNext\Database\Entry;
+use WpCyberNext\Database\Exceptions\MissingTableException;
+use WpCyberNext\Modules\Remediation\Exceptions\Missing_URL;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly
@@ -38,7 +38,7 @@ class Global_Remediation_Relationship_Entry extends Entry {
 	 * @param string $page_url
 	 * @param string $remediation_id
 	 * @return Global_Remediation_Relationship_Entry
-	 * @throws Missing_Table_Exception
+	 * @throws MissingTableException
 	 */
 	public static function get_relationship_entry( $page_url, $remediation_id ): Global_Remediation_Relationship_Entry {
 		return new Global_Remediation_Relationship_Entry([

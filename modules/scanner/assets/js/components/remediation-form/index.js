@@ -5,6 +5,7 @@ import IconButton from '@elementor/ui/IconButton';
 import Infotip from '@elementor/ui/Infotip';
 import Tooltip from '@elementor/ui/Tooltip';
 import Typography from '@elementor/ui/Typography';
+import { __ } from '@wordpress/i18n';
 import { RemediationSnippet } from '@ea11y-apps/scanner/components/remediation-form/remediation-snippet';
 import { uxMessaging } from '@ea11y-apps/scanner/constants/ux-messaging';
 import { useCopyToClipboard } from '@ea11y-apps/scanner/hooks/use-copy-to-clipboard';
@@ -16,7 +17,6 @@ import {
 	TitleBox,
 } from '@ea11y-apps/scanner/styles/manual-fixes.styles';
 import { remediationItem } from '@ea11y-apps/scanner/types/remediation-item';
-import { __ } from '@wordpress/i18n';
 
 export const RemediationForm = ({ item }) => {
 	const { copied, copyToClipboard } = useCopyToClipboard();

@@ -1,9 +1,9 @@
 <?php
 
-namespace EA11y\Modules\Remediation\Rest;
+namespace WpCyberNext\Modules\Remediation\Rest;
 
-use EA11y\Modules\Remediation\Classes\Route_Base;
-use EA11y\Modules\Remediation\Components\Cache_Cleaner;
+use WpCyberNext\Modules\Remediation\Classes\RouteBase;
+use WpCyberNext\Modules\Remediation\Components\Cache_Cleaner;
 use Throwable;
 use WP_Error;
 use WP_REST_Response;
@@ -12,7 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly
 }
 
-class Clear_Cache extends Route_Base {
+class Clear_Cache extends RouteBase {
 	public string $path = 'clear-cache';
 
 	public function get_methods(): array {

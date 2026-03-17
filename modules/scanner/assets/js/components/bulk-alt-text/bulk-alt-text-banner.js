@@ -1,15 +1,15 @@
-import Chip from '@elementor/ui/Chip';
-import Grid from '@elementor/ui/Grid';
-import Typography from '@elementor/ui/Typography';
-import { styled } from '@elementor/ui/styles';
-import BulkAltTextButton from '@ea11y-apps/scanner/components/bulk-alt-text/bulk-alt-text-button';
-import BulkBannerImageStack from '@ea11y-apps/scanner/components/bulk-alt-text/bulk-banner-image-stack';
-import { useScannerWizardContext } from '@ea11y-apps/scanner/context/scanner-wizard-context';
 import bulk1 from '@ea11y-apps/scanner/images/bulk-1.png';
 import bulk2 from '@ea11y-apps/scanner/images/bulk-2.png';
 import bulk3 from '@ea11y-apps/scanner/images/bulk-3.png';
 import bulk4 from '@ea11y-apps/scanner/images/bulk-4.png';
+import Chip from '@elementor/ui/Chip';
+import Grid from '@elementor/ui/Grid';
+import Typography from '@elementor/ui/Typography';
+import { styled } from '@elementor/ui/styles';
 import { sprintf, _n } from '@wordpress/i18n';
+import BulkAltTextButton from '@ea11y-apps/scanner/components/bulk-alt-text/bulk-alt-text-button';
+import BulkBannerImageStack from '@ea11y-apps/scanner/components/bulk-alt-text/bulk-banner-image-stack';
+import { useScannerWizardContext } from '@ea11y-apps/scanner/context/scanner-wizard-context';
 
 const BulkAltTextBanner = () => {
 	const { sortedViolations } = useScannerWizardContext();

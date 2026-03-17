@@ -2,11 +2,11 @@ import Alert from '@elementor/ui/Alert';
 import AlertAction from '@elementor/ui/AlertAction';
 import AlertTitle from '@elementor/ui/AlertTitle';
 import { styled } from '@elementor/ui/styles';
+import { __ } from '@wordpress/i18n';
 import { useSettings, useStorage } from '@ea11y/hooks';
 import { GOLINKS } from '@ea11y-apps/global/constants';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 import { getUpgradeLink } from '@ea11y-apps/global/utils/upgrade-link';
-import { __ } from '@wordpress/i18n';
 import { usePluginSettingsContext } from '../contexts/plugin-settings';
 import { openLink } from '../utils';
 

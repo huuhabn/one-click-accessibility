@@ -1,8 +1,8 @@
 import Button from '@elementor/ui/Button';
 import Typography from '@elementor/ui/Typography';
+import { __, sprintf } from '@wordpress/i18n';
 import PropTypes from 'prop-types';
 import PencilTickIcon from '@ea11y-apps/scanner/icons/pencil-tick-icon';
-import { __, sprintf } from '@wordpress/i18n';
 import GenerateAllButton from './generate-all-button';
 import { StyledMainWrapperGrid, StyledActionsGrid } from './styled-components';
 

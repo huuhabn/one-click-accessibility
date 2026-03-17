@@ -13,11 +13,11 @@ import {
 	bindTrigger,
 	usePopupState,
 } from '@elementor/ui/usePopupState';
+import { __ } from '@wordpress/i18n';
 import { PopupMenu } from '@ea11y/components';
 import { useSettings } from '@ea11y/hooks';
 import { GOLINKS } from '@ea11y-apps/global/constants';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
-import { __ } from '@wordpress/i18n';
 import { openLink } from '../../utils';
 
 const MyAccountMenu = () => {

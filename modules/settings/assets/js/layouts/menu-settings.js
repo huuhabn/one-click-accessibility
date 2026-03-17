@@ -9,11 +9,11 @@ import ListItem from '@elementor/ui/ListItem';
 import ListItemText from '@elementor/ui/ListItemText';
 import Typography from '@elementor/ui/Typography';
 import { styled } from '@elementor/ui/styles';
+import { useEffect, useState } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import { CapabilitiesItem } from '@ea11y/components';
 import { useSettings, useStorage } from '@ea11y/hooks';
 import { LogoSettings } from '@ea11y/layouts';
-import { useEffect, useState } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 import { MENU_SETTINGS } from '../constants/menu-settings';
 
 const StyledCardContent = styled(CardContent)`

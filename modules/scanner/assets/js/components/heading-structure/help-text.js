@@ -1,7 +1,7 @@
-import { injectTemplateVars } from '@ea11y-apps/global/utils/inject-template-vars';
-import { StyledDescription } from '@ea11y-apps/scanner/styles/heading-structure.styles';
 import { memo } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';
+import { injectTemplateVars } from '@ea11y-apps/global/utils/inject-template-vars';
+import { StyledDescription } from '@ea11y-apps/scanner/styles/heading-structure.styles';
 
 const HeadingStructureHelpText = memo(() => {
 	return (

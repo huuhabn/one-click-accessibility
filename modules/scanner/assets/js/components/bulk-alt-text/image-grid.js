@@ -2,9 +2,9 @@ import Alert from '@elementor/ui/Alert';
 import AlertTitle from '@elementor/ui/AlertTitle';
 import ErrorBoundary from '@elementor/ui/ErrorBoundary';
 import Grid from '@elementor/ui/Grid';
+import { __ } from '@wordpress/i18n';
 import ImageCard from '@ea11y-apps/scanner/components/bulk-alt-text/image-card';
 import { useScannerWizardContext } from '@ea11y-apps/scanner/context/scanner-wizard-context';
-import { __ } from '@wordpress/i18n';
 
 const ImageCardErrorFallback = () => (
 	<Alert severity="error" variant="outlined">

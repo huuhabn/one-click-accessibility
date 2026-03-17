@@ -1,10 +1,10 @@
 <?php
 
-namespace EA11y\Modules\Remediation\Actions;
+namespace WpCyberNext\Modules\Remediation\Actions;
 
 use DOMDocument;
 use DOMElement;
-use EA11y\Modules\Remediation\Classes\Remediation_Base;
+use WpCyberNext\Modules\Remediation\Classes\Remediation_Base;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly

@@ -1,7 +1,7 @@
 import Chip from '@elementor/ui/Chip';
+import { __ } from '@wordpress/i18n';
 import { Logo } from '@ea11y-apps/scanner/images';
 import { StyledTitle } from '@ea11y-apps/scanner/styles/app.styles';
-import { __ } from '@wordpress/i18n';
 
 const AppTitle = () => {
 	return (

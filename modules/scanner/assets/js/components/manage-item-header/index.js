@@ -6,12 +6,12 @@ import Chip from '@elementor/ui/Chip';
 import IconButton from '@elementor/ui/IconButton';
 import Tooltip from '@elementor/ui/Tooltip';
 import Typography from '@elementor/ui/Typography';
+import { __ } from '@wordpress/i18n';
 import PropTypes from 'prop-types';
 import {
 	ItemHeader,
 	ItemTitle,
 } from '@ea11y-apps/scanner/styles/manual-fixes.styles';
-import { __ } from '@wordpress/i18n';
 
 export const ManageItemHeader = ({ isActive, openEdit, global }) => {
 	return (

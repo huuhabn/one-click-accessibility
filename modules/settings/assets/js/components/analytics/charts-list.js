@@ -10,6 +10,9 @@ import Select from '@elementor/ui/Select';
 import SvgIcon from '@elementor/ui/SvgIcon';
 import Typography from '@elementor/ui/Typography';
 import { styled } from '@elementor/ui/styles';
+import { dateI18n } from '@wordpress/date';
+import { Suspense } from '@wordpress/element';
+import { __, sprintf } from '@wordpress/i18n';
 import { AnalyticsToggle } from '@ea11y/components/analytics';
 import {
 	LineChart,
@@ -22,9 +25,6 @@ import {
 	UsageTableSkeleton,
 } from '@ea11y/components/analytics/skeleton';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
-import { dateI18n } from '@wordpress/date';
-import { Suspense } from '@wordpress/element';
-import { __, sprintf } from '@wordpress/i18n';
 import { useAnalyticsContext } from '../../contexts/analytics-context';
 
 export const ChartsList = () => {

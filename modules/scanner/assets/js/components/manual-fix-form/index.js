@@ -10,6 +10,9 @@ import Infotip from '@elementor/ui/Infotip';
 import Link from '@elementor/ui/Link';
 import Tooltip from '@elementor/ui/Tooltip';
 import Typography from '@elementor/ui/Typography';
+import { speak } from '@wordpress/a11y';
+import { useState } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import PropTypes from 'prop-types';
 import { useToastNotification } from '@ea11y-apps/global/hooks';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
@@ -29,9 +32,6 @@ import {
 	TitleBox,
 } from '@ea11y-apps/scanner/styles/manual-fixes.styles';
 import { scannerItem } from '@ea11y-apps/scanner/types/scanner-item';
-import { speak } from '@wordpress/a11y';
-import { useState } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 
 export const ManualFixForm = ({ item, current, setOpen }) => {
 	const { openedBlock, currentScanId } = useScannerWizardContext();

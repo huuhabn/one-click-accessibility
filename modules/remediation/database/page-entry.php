@@ -1,11 +1,11 @@
 <?php
 
-namespace EA11y\Modules\Remediation\Database;
+namespace WpCyberNext\Modules\Remediation\Database;
 
-use EA11y\Classes\Database\Entry;
-use EA11y\Classes\Database\Exceptions\Missing_Table_Exception;
-use EA11y\Modules\Remediation\Classes\Utils;
-use EA11y\Modules\Remediation\Exceptions\Missing_URL;
+use WpCyberNext\Database\Entry;
+use WpCyberNext\Database\Exceptions\MissingTableException;
+use WpCyberNext\Modules\Remediation\Classes\Utils;
+use WpCyberNext\Modules\Remediation\Exceptions\Missing_URL;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly
@@ -135,7 +135,7 @@ class Page_Entry extends Entry {
 
 
 	/**
-	 * @throws Missing_Table_Exception
+	 * @throws MissingTableException
 	 */
 	public static function get_page_entry( $url ) {
 		$page_entry = new Page_Entry( [
@@ -155,7 +155,7 @@ class Page_Entry extends Entry {
 				$page->__set( Page_Table::FULL_HTML, null );
 				$page->save();
 			}
-		} catch ( Missing_Table_Exception $exception ) {
+		} catch ( MissingTableException $exception ) {
 			return;
 		}
 	}

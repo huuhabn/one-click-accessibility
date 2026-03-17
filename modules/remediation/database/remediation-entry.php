@@ -1,9 +1,9 @@
 <?php
 
-namespace EA11y\Modules\Remediation\Database;
+namespace WpCyberNext\Modules\Remediation\Database;
 
-use EA11y\Classes\Database\Entry;
-use EA11y\Modules\Remediation\Exceptions\Missing_URL;
+use WpCyberNext\Database\Entry;
+use WpCyberNext\Modules\Remediation\Exceptions\Missing_URL;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly

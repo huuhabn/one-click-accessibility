@@ -1,8 +1,8 @@
 import Box from '@elementor/ui/Box';
 import Typography from '@elementor/ui/Typography';
 import { styled } from '@elementor/ui/styles';
-import PropTypes from 'prop-types';
 import { __, sprintf } from '@wordpress/i18n';
+import PropTypes from 'prop-types';
 
 const IssueList = ({ issueLevels }) => {
 	return (

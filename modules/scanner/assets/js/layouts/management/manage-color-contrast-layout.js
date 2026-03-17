@@ -1,3 +1,4 @@
+import { useState } from '@wordpress/element';
 import { getDataFromCss } from '@ea11y-apps/global/utils/color-contrast-helpers';
 import { ColorContrastForm } from '@ea11y-apps/scanner/components/color-contrast-form';
 import { FormNavigation } from '@ea11y-apps/scanner/components/form-navigation';
@@ -7,7 +8,6 @@ import { useScannerWizardContext } from '@ea11y-apps/scanner/context/scanner-wiz
 import { StyledContent } from '@ea11y-apps/scanner/styles/app.styles';
 import { checkContrastAA } from '@ea11y-apps/scanner/utils/calc-color-ratio';
 import { getElementByXPath } from '@ea11y-apps/scanner/utils/get-element-by-xpath';
-import { useState } from '@wordpress/element';
 
 export const ManageColorContrastLayout = () => {
 	const {

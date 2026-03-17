@@ -5,10 +5,10 @@ import DialogContent from '@elementor/ui/DialogContent';
 import DialogContentText from '@elementor/ui/DialogContentText';
 import DialogHeader from '@elementor/ui/DialogHeader';
 import DialogTitle from '@elementor/ui/DialogTitle';
-import { useSettings, useStorage } from '@ea11y/hooks';
-import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 import { useEffect } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';
+import { useSettings, useStorage } from '@ea11y/hooks';
+import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 import { usePluginSettingsContext } from '../../contexts/plugin-settings';
 
 const GetStartedModal = () => {

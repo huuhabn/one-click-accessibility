@@ -9,9 +9,9 @@ import Tooltip from '@elementor/ui/Tooltip';
 import Typography from '@elementor/ui/Typography';
 import { styled } from '@elementor/ui/styles';
 import { UnstableColorIndicator } from '@elementor/ui/unstable';
+import { __ } from '@wordpress/i18n';
 import PropTypes from 'prop-types';
 import { SunIcon, SunOffIcon } from '@ea11y-apps/scanner/images';
-import { __ } from '@wordpress/i18n';
 
 export const ColorSetDisabled = ({ title, description }) => {
 	return (

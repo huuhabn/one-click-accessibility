@@ -1,8 +1,8 @@
 import Button from '@elementor/ui/Button';
+import { __ } from '@wordpress/i18n';
 import { useScannerWizardContext } from '@ea11y-apps/scanner/context/scanner-wizard-context';
 import { useManageActions } from '@ea11y-apps/scanner/hooks/use-manage-actions';
 import { StyledBanIcon } from '@ea11y-apps/scanner/styles/app.styles';
-import { __ } from '@wordpress/i18n';
 
 export const DisableButton = () => {
 	const { remediations } = useScannerWizardContext();

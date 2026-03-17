@@ -1,3 +1,4 @@
+import { useEffect } from '@wordpress/element';
 import { BLOCKS, MANAGE_URL_PARAM } from '@ea11y-apps/scanner/constants';
 import { scannerWizard } from '@ea11y-apps/scanner/services/scanner-wizard';
 import {
@@ -5,7 +6,6 @@ import {
 	removeExistingFocus,
 } from '@ea11y-apps/scanner/utils/focus-on-element';
 import { getElementByXPath } from '@ea11y-apps/scanner/utils/get-element-by-xpath';
-import { useEffect } from '@wordpress/element';
 
 export default function useScannerWizardEffects(state, actions) {
 	const {

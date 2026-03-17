@@ -10,6 +10,7 @@ import {
 import AlignLeftIcon from '@elementor/icons/AlignLeftIcon';
 import LinkIcon from '@elementor/icons/LinkIcon';
 import WorldIcon from '@elementor/icons/WorldIcon';
+import { __ } from '@wordpress/i18n';
 import ContrastIcon from '@ea11y/icons/contrast';
 import FocusIcon from '@ea11y/icons/focus-icon';
 import GrayscaleIcon from '@ea11y/icons/graysacale';
@@ -24,7 +25,6 @@ import ScreenReaderIcon from '@ea11y/icons/screen-reader-icon';
 import SitemapIcon from '@ea11y/icons/sitemap-icon';
 import StatementIcon from '@ea11y/icons/statement-icon';
 import TextSizeIcon from '@ea11y/icons/text-size';
-import { __ } from '@wordpress/i18n';
 
 export const SKELETON_OPTIONS = Object.freeze({
 	SPEED: 2,

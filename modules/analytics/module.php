@@ -1,12 +1,12 @@
 <?php
 
-namespace EA11y\Modules\Analytics;
+namespace WpCyberNext\Modules\Analytics;
 
-use EA11y\Classes\Module_Base;
-use EA11y\Modules\Analytics\Database\Analytics_Table;
-use EA11y\Modules\Analytics\Rest\Statistic;
-use EA11y\Modules\Settings\Classes\Settings;
-use EA11y\Modules\Settings\Module as SettingsModule;
+use WpCyberNext\ModuleBase;
+use WpCyberNext\Modules\Analytics\Database\Analytics_Table;
+use WpCyberNext\Modules\Analytics\Rest\Statistic;
+use WpCyberNext\Modules\Settings\Classes\Settings;
+use WpCyberNext\Modules\Settings\Module as SettingsModule;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly
@@ -15,7 +15,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * Class Module
  */
-class Module extends Module_Base {
+class Module extends ModuleBase {
 
 	/**
 	 * Get module name.

@@ -16,14 +16,14 @@ import {
 	bindTrigger,
 	usePopupState,
 } from '@elementor/ui/usePopupState';
+import { useRef, useState, useEffect } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import { PopupMenu, QuotaIndicator } from '@ea11y/components';
 import { useSettings } from '@ea11y/hooks';
 import { GOLINKS } from '@ea11y-apps/global/constants';
 import { useAuth } from '@ea11y-apps/global/hooks/use-auth';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 import { getUpgradeLink } from '@ea11y-apps/global/utils/upgrade-link';
-import { useRef, useState, useEffect } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 import { usePluginSettingsContext } from '../../contexts/plugin-settings';
 import { openLink } from '../../utils';
 

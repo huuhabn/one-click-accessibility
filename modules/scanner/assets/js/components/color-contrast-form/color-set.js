@@ -9,12 +9,12 @@ import Tooltip from '@elementor/ui/Tooltip';
 import Typography from '@elementor/ui/Typography';
 import { styled } from '@elementor/ui/styles';
 import { UnstableColorPicker } from '@elementor/ui/unstable';
+import { useEffect, useState } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import PropTypes from 'prop-types';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 import { SunIcon, SunOffIcon } from '@ea11y-apps/scanner/images';
 import { hexToHsl, hslToHex } from '@ea11y-apps/scanner/utils/convert-colors';
-import { useEffect, useState } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 
 export const ColorSet = ({ title, color, initialColor, setColor, area }) => {
 	const [selectedColor, setSelectedColor] = useState(initialColor);

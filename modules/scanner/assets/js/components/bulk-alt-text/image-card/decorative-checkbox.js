@@ -1,8 +1,8 @@
 import Checkbox from '@elementor/ui/Checkbox';
 import FormControlLabel from '@elementor/ui/FormControlLabel';
 import Typography from '@elementor/ui/Typography';
-import PropTypes from 'prop-types';
 import { __ } from '@wordpress/i18n';
+import PropTypes from 'prop-types';
 
 const DecorativeCheckbox = ({ checked, onChange }) => {
 	return (

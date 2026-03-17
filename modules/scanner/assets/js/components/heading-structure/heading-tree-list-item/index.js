@@ -1,4 +1,6 @@
 import Collapse from '@elementor/ui/Collapse';
+import { memo, useEffect, useState } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import PropTypes from 'prop-types';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 import HeadingTreeListItemActions from '@ea11y-apps/scanner/components/heading-structure/heading-tree-list-item/actions';
@@ -6,7 +8,7 @@ import HeadingTreeListItemAlert from '@ea11y-apps/scanner/components/heading-str
 import HeadingTreeListItemTopWrapper from '@ea11y-apps/scanner/components/heading-structure/heading-tree-list-item/top-wrapper';
 import { useHeadingStructureContext } from '@ea11y-apps/scanner/context/heading-structure-context';
 import { useHeadingNodeManipulation } from '@ea11y-apps/scanner/hooks/use-heading-node-manipulation';
-import { EA11Y_RULES } from '@ea11y-apps/scanner/rules';
+import { WP_CYBERNEXT_RULES } from '@ea11y-apps/scanner/rules';
 import {
 	StyledListItemBottomWrapper,
 	StyledListItemDetails,
@@ -14,8 +16,6 @@ import {
 	StyledTreeListItem,
 } from '@ea11y-apps/scanner/styles/heading-structure.styles';
 import { HEADING_STATUS } from '@ea11y-apps/scanner/types/heading';
-import { memo, useEffect, useState } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 import { HEADING_OPTIONS } from '../constants';
 
 const HeadingStructureHeadingTreeListItemBase = ({
@@ -171,7 +171,7 @@ HeadingStructureHeadingTreeListItem.propTypes = {
 	content: PropTypes.string.isRequired,
 	node: PropTypes.object.isRequired,
 	status: PropTypes.oneOf(Object.values(HEADING_STATUS)).isRequired,
-	violation: PropTypes.oneOf(Object.values(EA11Y_RULES)),
+	violation: PropTypes.oneOf(Object.values(WP_CYBERNEXT_RULES)),
 	isExpanded: PropTypes.bool.isRequired,
 	toggleHeading: PropTypes.func.isRequired,
 };

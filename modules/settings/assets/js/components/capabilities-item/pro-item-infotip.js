@@ -8,11 +8,11 @@ import Chip from '@elementor/ui/Chip';
 import Infotip from '@elementor/ui/Infotip';
 import Typography from '@elementor/ui/Typography';
 import { styled } from '@elementor/ui/styles';
+import { __ } from '@wordpress/i18n';
 import { ProCrownIcon } from '@ea11y/icons';
 import { GOLINKS } from '@ea11y-apps/global/constants';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 import { getUpgradeLink } from '@ea11y-apps/global/utils/upgrade-link';
-import { __ } from '@wordpress/i18n';
 import { PRO_FEATURES } from '../../constants/index';
 import { openLink } from '../../utils/index';
 

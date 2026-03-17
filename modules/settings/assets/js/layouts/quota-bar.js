@@ -9,9 +9,9 @@ import {
 	bindTrigger,
 	usePopupState,
 } from '@elementor/ui/usePopupState';
+import { __ } from '@wordpress/i18n';
 import { PopupMenu, QuotaBarGroup, QuotaIndicator } from '@ea11y/components';
 import { useSavedSettings, useSettings } from '@ea11y/hooks';
-import { __ } from '@wordpress/i18n';
 
 const QuotaBar = () => {
 	const { openSidebar } = useSettings();

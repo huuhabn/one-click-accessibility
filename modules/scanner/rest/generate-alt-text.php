@@ -1,13 +1,13 @@
 <?php
 
-namespace EA11y\Modules\Scanner\Rest;
+namespace WpCyberNext\Modules\Scanner\Rest;
 
-use EA11y\Modules\Scanner\Classes\Route_Base;
-use EA11y\Modules\Scanner\Classes\Utils;
-use EA11y\Classes\Utils as Global_Utils;
-use EA11y\Classes\Client\Client_Response;
-use EA11y\Classes\Exceptions\Quota_Exceeded_Error;
-use EA11y\Classes\Exceptions\Quota_API_Error;
+use WpCyberNext\Modules\Scanner\Classes\RouteBase;
+use WpCyberNext\Modules\Scanner\Classes\Utils;
+use WpCyberNext\Utils as Global_Utils;
+use WpCyberNext\Client\Client_Response;
+use WpCyberNext\Exceptions\QuotaExceededError;
+use WpCyberNext\Exceptions\QuotaAPIError;
 use Throwable;
 use WP_Error;
 use WP_REST_Response;
@@ -16,7 +16,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly
 }
 
-class Generate_Alt_Text extends Route_Base {
+class Generate_Alt_Text extends RouteBase {
 	public string $path = 'generate-alt-text';
 
 	public function get_methods(): array {
@@ -71,12 +71,12 @@ class Generate_Alt_Text extends Route_Base {
 				],
 			] );
 
-		} catch ( Quota_Exceeded_Error $e ) {
+		} catch ( QuotaExceededError $e ) {
 			return $this->respond_error_json( [
 				'message' => 'AI credits quota has been exceeded.',
 				'code' => 'quota_exceeded',
 			] );
-		} catch ( Quota_API_Error $e ) {
+		} catch ( QuotaAPIError $e ) {
 			return $this->respond_error_json( [
 				'message' => 'Quota API error. Try again after sometime.',
 				'code' => 'quota_api_error',

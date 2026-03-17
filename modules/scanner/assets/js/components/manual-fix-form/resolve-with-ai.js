@@ -12,6 +12,8 @@ import IconButton from '@elementor/ui/IconButton';
 import Infotip from '@elementor/ui/Infotip';
 import Tooltip from '@elementor/ui/Tooltip';
 import Typography from '@elementor/ui/Typography';
+import { useState } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import PropTypes from 'prop-types';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 import { SetGlobal } from '@ea11y-apps/scanner/components/manage-footer-actions/page/set-global';
@@ -29,8 +31,6 @@ import {
 	StyledSnippet,
 } from '@ea11y-apps/scanner/styles/manual-fixes.styles';
 import { scannerItem } from '@ea11y-apps/scanner/types/scanner-item';
-import { useState } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 
 export const ResolveWithAi = ({ item, current }) => {
 	const { openedBlock } = useScannerWizardContext();

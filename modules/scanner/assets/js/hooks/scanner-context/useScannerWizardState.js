@@ -1,9 +1,9 @@
+import { useState } from '@wordpress/element';
 import {
 	BLOCKS,
 	INITIAL_SORTED_VIOLATIONS,
 	MANUAL_GROUPS,
 } from '@ea11y-apps/scanner/constants';
-import { useState } from '@wordpress/element';
 
 const initialAltTextData = { manage: [], main: [] };
 const initialColorContrastData = { manage: [], main: [] };

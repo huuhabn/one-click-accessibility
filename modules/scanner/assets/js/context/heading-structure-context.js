@@ -1,3 +1,5 @@
+import { createContext, useContext, useState } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import PropTypes from 'prop-types';
 import { APIScanner } from '@ea11y-apps/scanner/api/APIScanner';
 import useScannerSettings from '@ea11y-apps/scanner/hooks/use-scanner-settings';
@@ -10,8 +12,6 @@ import {
 	calculateStats,
 	validateHeadings,
 } from '@ea11y-apps/scanner/utils/validate-headings';
-import { createContext, useContext, useState } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 import { useScannerWizardContext } from './scanner-wizard-context';
 
 export const HeadingStructureContext = createContext({});

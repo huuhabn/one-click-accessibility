@@ -1,11 +1,11 @@
 <?php
 
-namespace EA11y\Modules\Scanner\Rest;
+namespace WpCyberNext\Modules\Scanner\Rest;
 
-use EA11y\Modules\Remediation\Database\Page_Entry;
-use EA11y\Modules\Remediation\Database\Remediation_Entry;
-use EA11y\Modules\Scanner\Classes\Route_Base;
-use EA11y\Modules\Scanner\Database\Scan_Entry;
+use WpCyberNext\Modules\Remediation\Database\Page_Entry;
+use WpCyberNext\Modules\Remediation\Database\Remediation_Entry;
+use WpCyberNext\Modules\Scanner\Classes\RouteBase;
+use WpCyberNext\Modules\Scanner\Database\Scan_Entry;
 use Throwable;
 use WP_Error;
 use WP_REST_Response;
@@ -14,7 +14,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly
 }
 
-class Scanner_Results extends Route_Base {
+class Scanner_Results extends RouteBase {
 	public string $path = 'results';
 
 	public function get_methods(): array {

@@ -1,4 +1,3 @@
-import PropTypes from 'prop-types';
 import { speak } from '@wordpress/a11y';
 import {
 	createContext,
@@ -8,6 +7,7 @@ import {
 	useCallback,
 } from '@wordpress/element';
 import { __, sprintf } from '@wordpress/i18n';
+import PropTypes from 'prop-types';
 
 const BulkGenerationContext = createContext(null);
 

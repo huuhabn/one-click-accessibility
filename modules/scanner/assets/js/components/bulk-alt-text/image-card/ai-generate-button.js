@@ -3,12 +3,12 @@ import IconButton from '@elementor/ui/IconButton';
 import Infotip from '@elementor/ui/Infotip';
 import InputAdornment from '@elementor/ui/InputAdornment';
 import Tooltip from '@elementor/ui/Tooltip';
+import { __ } from '@wordpress/i18n';
 import PropTypes from 'prop-types';
 import { mixpanelEvents } from '@ea11y-apps/global/services/mixpanel/mixpanel-events';
 import { mixpanelService } from '@ea11y-apps/global/services/mixpanel/mixpanel-service';
 import { UpgradeContent } from '@ea11y-apps/scanner/components/upgrade-info-tip/upgrade-content';
 import { AI_QUOTA_LIMIT, IS_PRO_PLAN } from '@ea11y-apps/scanner/constants';
-import { __ } from '@wordpress/i18n';
 
 const AIGenerateButton = ({ onGenerate, disabled, isLoading }) => {
 	const onUpgradeHover = () => {

@@ -1,5 +1,7 @@
 import Box from '@elementor/ui/Box';
 import { styled } from '@elementor/ui/styles';
+import { useEffect } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import { ChartsList } from '@ea11y/components/analytics';
 import UpgradeModal from '@ea11y/components/upgrade-modal';
 import {
@@ -8,8 +10,6 @@ import {
 	StyledWideBox,
 } from '@ea11y/pages/pages.styles';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
-import { useEffect } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 import { useAnalyticsContext } from '../contexts/analytics-context';
 
 const Analytics = () => {

@@ -1,15 +1,15 @@
 <?php
 
-namespace EA11y\Modules\Dashboard;
+namespace WpCyberNext\Modules\Dashboard;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly.
 }
 
-use EA11y\Classes\Module_Base;
-use EA11y\Modules\Dashboard\Widgets\Ally_Dashboard_Widget;
+use WpCyberNext\ModuleBase;
+use WpCyberNext\Modules\Dashboard\Widgets\Stats;
 
-class Module extends Module_Base {
+class Module extends ModuleBase {
 	public function get_name(): string {
 		return 'dashboard';
 	}
@@ -19,6 +19,6 @@ class Module extends Module_Base {
 	 */
 	public function __construct() {
 		// Add Ally dashboard widget
-		Ally_Dashboard_Widget::init();
+		Stats::init();
 	}
 }

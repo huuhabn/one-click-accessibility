@@ -1,9 +1,9 @@
 <?php
 
-namespace EA11y\Modules\Reviews\Rest;
+namespace WpCyberNext\Modules\Reviews\Rest;
 
-use EA11y\Modules\Reviews\Classes\Feedback_Handler;
-use EA11y\Modules\Reviews\Classes\Route_Base;
+use WpCyberNext\Modules\Reviews\Classes\Feedback_Handler;
+use WpCyberNext\Modules\Reviews\Classes\RouteBase;
 use Throwable;
 use WP_Error;
 use WP_REST_Request;
@@ -14,7 +14,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 
-class Feedback extends Route_Base {
+class Feedback extends RouteBase {
 	public string $path = 'review';
 
 	public function get_methods(): array {

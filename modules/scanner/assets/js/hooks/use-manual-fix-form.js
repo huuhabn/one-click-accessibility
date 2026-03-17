@@ -1,3 +1,5 @@
+import { useEffect, useRef, useState } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import PropTypes from 'prop-types';
 import { useToastNotification } from '@ea11y-apps/global/hooks';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
@@ -7,8 +9,6 @@ import { useScannerWizardContext } from '@ea11y-apps/scanner/context/scanner-wiz
 import { scannerItem } from '@ea11y-apps/scanner/types/scanner-item';
 import { removeExistingFocus } from '@ea11y-apps/scanner/utils/focus-on-element';
 import { getElementContext } from '@ea11y-apps/scanner/utils/get-element-context';
-import { useEffect, useRef, useState } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 
 export const useManualFixForm = ({ item, current }) => {
 	const {

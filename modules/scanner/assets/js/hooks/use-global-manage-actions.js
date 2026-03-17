@@ -1,9 +1,9 @@
+import { useState } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import { useToastNotification } from '@ea11y-apps/global/hooks';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 import { APIScanner } from '@ea11y-apps/scanner/api/APIScanner';
 import { useScannerWizardContext } from '@ea11y-apps/scanner/context/scanner-wizard-context';
-import { useState } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 
 export const useGlobalManageActions = () => {
 	const { error } = useToastNotification();

@@ -1,10 +1,10 @@
 <?php
 
-namespace EA11y\Modules\Analytics\Rest;
+namespace WpCyberNext\Modules\Analytics\Rest;
 
 use DateTime;
-use EA11y\Modules\Analytics\Classes\Route_Base;
-use EA11y\Modules\Analytics\Database\Analytics_Entry;
+use WpCyberNext\Modules\Analytics\Classes\RouteBase;
+use WpCyberNext\Modules\Analytics\Database\Analytics_Entry;
 
 use Throwable;
 use WP_Error;
@@ -15,7 +15,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly
 }
 
-class Statistic extends Route_Base {
+class Statistic extends RouteBase {
 	protected $auth = true;
 	public string $path = 'statistic';
 

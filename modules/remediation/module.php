@@ -1,19 +1,19 @@
 <?php
 
-namespace EA11y\Modules\Remediation;
+namespace WpCyberNext\Modules\Remediation;
 
-use EA11y\Classes\Module_Base;
-use EA11y\Modules\Connect\Module as Connect;
-use EA11y\Modules\Remediation\Database\Global_Remediation_Relationship_Table;
-use EA11y\Modules\Remediation\Database\Page_Table;
-use EA11y\Modules\Remediation\Database\Remediation_Table;
-use EA11y\Modules\Legacy\Module as LegacyModule;
+use WpCyberNext\ModuleBase;
+use WpCyberNext\Modules\Connect\Module as Connect;
+use WpCyberNext\Modules\Remediation\Database\Global_Remediation_Relationship_Table;
+use WpCyberNext\Modules\Remediation\Database\Page_Table;
+use WpCyberNext\Modules\Remediation\Database\Remediation_Table;
+use WpCyberNext\Modules\Core\Module as LegacyModule;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly.
 }
 
-class Module extends Module_Base {
+class Module extends ModuleBase {
 
 	public function get_name(): string {
 		return 'remediation';

@@ -1,12 +1,12 @@
 import Button from '@elementor/ui/Button';
 import Typography from '@elementor/ui/Typography';
+import { __ } from '@wordpress/i18n';
 import { useAuth } from '@ea11y-apps/global/hooks/use-auth';
 import { NotConnectedImage } from '@ea11y-apps/scanner/images';
 import {
 	ReconnectDescription,
 	StateContainer,
 } from '@ea11y-apps/scanner/styles/app.styles';
-import { __ } from '@wordpress/i18n';
 
 export const NotConnectedMessage = () => {
 	const { redirectToConnect } = useAuth();

@@ -3,10 +3,10 @@ import Divider from '@elementor/ui/Divider';
 import Drawer from '@elementor/ui/Drawer';
 import IconButton from '@elementor/ui/IconButton';
 import { styled } from '@elementor/ui/styles';
+import { __ } from '@wordpress/i18n';
 import { SidebarHeading, SidebarMenu } from '@ea11y/components';
 import { useSettings } from '@ea11y/hooks';
 import { QuotaBar } from '@ea11y/layouts';
-import { __ } from '@wordpress/i18n';
 import { usePluginSettingsContext } from '../contexts/plugin-settings';
 
 const Sidebar = () => {

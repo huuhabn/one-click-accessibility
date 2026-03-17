@@ -1,5 +1,7 @@
+/* eslint-disable */
 import Button from '@elementor/ui/Button';
 import Typography from '@elementor/ui/Typography';
+import { __, sprintf } from '@wordpress/i18n';
 import CrownFilled from '@ea11y-apps/global/icons/crown-filled';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 import { getUpgradeLink } from '@ea11y-apps/global/utils/upgrade-link';
@@ -9,7 +11,6 @@ import {
 	QuotaMessageContainer,
 	StateContainer,
 } from '@ea11y-apps/scanner/styles/app.styles';
-import { __, sprintf } from '@wordpress/i18n';
 
 export const QuotaMessage = () => {
 	const onUpgrade = () => {

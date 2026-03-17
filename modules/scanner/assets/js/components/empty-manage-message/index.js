@@ -1,11 +1,11 @@
 import Button from '@elementor/ui/Button';
 import Typography from '@elementor/ui/Typography';
 
+import { __ } from '@wordpress/i18n';
 import { BLOCKS } from '@ea11y-apps/scanner/constants';
 import { useTabsContext } from '@ea11y-apps/scanner/context/tabs-context';
 import { EmptyImage } from '@ea11y-apps/scanner/images';
 import { StateContainer } from '@ea11y-apps/scanner/styles/app.styles';
-import { __ } from '@wordpress/i18n';
 
 export const EmptyManageMessage = () => {
 	const { tabsProps } = useTabsContext();

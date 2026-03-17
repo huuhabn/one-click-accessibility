@@ -11,6 +11,8 @@ import Menu from '@elementor/ui/Menu';
 import MenuItem from '@elementor/ui/MenuItem';
 import MenuItemIcon from '@elementor/ui/MenuItemIcon';
 import MenuItemText from '@elementor/ui/MenuItemText';
+import { useRef, useState } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import { ELEMENTOR_URL } from '@ea11y-apps/global/constants';
 import { useToastNotification } from '@ea11y-apps/global/hooks';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
@@ -20,8 +22,6 @@ import { useScannerWizardContext } from '@ea11y-apps/scanner/context/scanner-wiz
 import useScannerSettings from '@ea11y-apps/scanner/hooks/use-scanner-settings';
 import { DisabledMenuItemText } from '@ea11y-apps/scanner/styles/app.styles';
 import { areNoHeadingsDefined } from '@ea11y-apps/scanner/utils/page-headings';
-import { useRef, useState } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 
 export const DropdownMenu = () => {
 	const { remediations, isManage, openedBlock, setOpenedBlock, runNewScan } =

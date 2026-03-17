@@ -1,6 +1,7 @@
 import WorldIcon from '@elementor/icons/WorldIcon';
 import Chip from '@elementor/ui/Chip';
 import Typography from '@elementor/ui/Typography';
+import { __, sprintf } from '@wordpress/i18n';
 import PropTypes from 'prop-types';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 import { ButtonMenu } from '@ea11y-apps/scanner/components/block-button/button-menu';
@@ -10,7 +11,6 @@ import {
 	ActionButton,
 	ManageButtonWrap,
 } from '@ea11y-apps/scanner/styles/app.styles';
-import { __, sprintf } from '@wordpress/i18n';
 
 export const ManageButton = ({ title, count, block, global = false }) => {
 	const {

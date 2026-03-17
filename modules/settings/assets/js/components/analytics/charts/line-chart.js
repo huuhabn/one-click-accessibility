@@ -3,10 +3,10 @@ import CardHeader from '@elementor/ui/CardHeader';
 import Typography from '@elementor/ui/Typography';
 import { useTheme } from '@elementor/ui/styles';
 import { LineChart as MuiLineChart } from '@mui/x-charts/LineChart';
+import { dateI18n } from '@wordpress/date';
 import { LineChartTitle } from '@ea11y/components/analytics/components/line-chart-title';
 import { LineTooltip } from '@ea11y/components/analytics/components/line-tooltip';
 import { NoData } from '@ea11y/components/analytics/components/no-data';
-import { dateI18n } from '@wordpress/date';
 import { useAnalyticsContext } from '../../../contexts/analytics-context';
 
 export const LineChart = () => {

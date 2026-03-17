@@ -4,9 +4,9 @@ import Skeleton from '@elementor/ui/Skeleton';
 import Stack from '@elementor/ui/Stack';
 import Typography from '@elementor/ui/Typography';
 import { styled } from '@elementor/ui/styles';
+import { useEffect, useRef, useState } from '@wordpress/element';
 import { PieChartTitle } from '@ea11y/components/analytics/components/pie-chart-title';
 import { StyledCardContent } from '@ea11y/pages/pages.styles';
-import { useEffect, useRef, useState } from '@wordpress/element';
 
 export const PieChartSkeleton = ({ animated }) => {
 	const containerRef = useRef(null);

@@ -1,17 +1,17 @@
 <?php
 
-namespace EA11y\Modules\Scanner\Classes;
+namespace WpCyberNext\Modules\Scanner\Classes;
 
-use EA11y\Classes\Rest\Route;
+use WpCyberNext\Rest\Route;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly
 }
 
 /**
- * Class Route_Base
+ * Class RouteBase
  */
-class Route_Base extends Route {
+class RouteBase extends Route {
 	protected bool $override = false;
 	protected $auth = true;
 	protected string $path = '';

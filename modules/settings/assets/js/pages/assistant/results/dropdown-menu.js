@@ -9,11 +9,11 @@ import MenuItemIcon from '@elementor/ui/MenuItemIcon';
 import MenuItemText from '@elementor/ui/MenuItemText';
 import Tooltip from '@elementor/ui/Tooltip';
 import { styled } from '@elementor/ui/styles';
-import PropTypes from 'prop-types';
-import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 import { useRef, useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';
 import { addQueryArgs } from '@wordpress/url';
+import PropTypes from 'prop-types';
+import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
 
 export const DropdownMenu = ({ pageUrl, remediationCount }) => {
 	const [isOpened, setIsOpened] = useState(false);

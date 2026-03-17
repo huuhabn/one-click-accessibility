@@ -2,6 +2,8 @@ import AlertTitle from '@elementor/ui/AlertTitle';
 import Box from '@elementor/ui/Box';
 import Divider from '@elementor/ui/Divider';
 import Typography from '@elementor/ui/Typography';
+import { useEffect } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import PropTypes from 'prop-types';
 import { ImagePreview } from '@ea11y-apps/scanner/components/alt-text-form/image-preview';
 import ManageFooterActions from '@ea11y-apps/scanner/components/manage-footer-actions';
@@ -16,8 +18,6 @@ import {
 	removeExistingFocus,
 } from '@ea11y-apps/scanner/utils/focus-on-element';
 import { getElementByXPath } from '@ea11y-apps/scanner/utils/get-element-by-xpath';
-import { useEffect } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 
 export const ManageAltText = ({ item, current, openEdit }) => {
 	const data = JSON.parse(item?.content);

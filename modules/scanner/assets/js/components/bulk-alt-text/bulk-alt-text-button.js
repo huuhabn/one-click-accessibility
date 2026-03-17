@@ -1,6 +1,7 @@
 import CrownFilledIcon from '@elementor/icons/CrownFilledIcon';
 import Button from '@elementor/ui/Button';
 import Infotip from '@elementor/ui/Infotip';
+import { __ } from '@wordpress/i18n';
 import { useModal } from '@ea11y/hooks';
 import { mixpanelEvents } from '@ea11y-apps/global/services/mixpanel/mixpanel-events';
 import { mixpanelService } from '@ea11y-apps/global/services/mixpanel/mixpanel-service';
@@ -8,7 +9,6 @@ import BulkAltTextManager from '@ea11y-apps/scanner/components/bulk-alt-text/bul
 import UpgradeInfotip from '@ea11y-apps/scanner/components/bulk-alt-text/upgrade-infotip';
 import { IS_PRO_PLAN } from '@ea11y-apps/scanner/constants';
 import WandIcon from '@ea11y-apps/scanner/icons/wand-icon';
-import { __ } from '@wordpress/i18n';
 
 const BulkAltTextButton = () => {
 	const { open, close, isOpen } = useModal(false);

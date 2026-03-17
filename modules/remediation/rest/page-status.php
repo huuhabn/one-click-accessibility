@@ -1,9 +1,9 @@
 <?php
 
-namespace EA11y\Modules\Remediation\Rest;
+namespace WpCyberNext\Modules\Remediation\Rest;
 
-use EA11y\Modules\Remediation\Classes\Route_Base;
-use EA11y\Modules\Remediation\Database\Page_Entry;
+use WpCyberNext\Modules\Remediation\Classes\RouteBase;
+use WpCyberNext\Modules\Remediation\Database\Page_Entry;
 use Throwable;
 use WP_Error;
 use WP_REST_Response;
@@ -12,7 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly
 }
 
-class Page_Status extends Route_Base {
+class Page_Status extends RouteBase {
 	public string $path = 'page-status';
 
 	public function get_methods(): array {

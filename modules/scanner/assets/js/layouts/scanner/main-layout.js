@@ -1,8 +1,8 @@
 import CardContent from '@elementor/ui/CardContent';
 import Typography from '@elementor/ui/Typography';
 import { styled } from '@elementor/ui/styles';
-import { MainList } from '@ea11y-apps/scanner/components/main-list';
 import { __ } from '@wordpress/i18n';
+import { MainList } from '@ea11y-apps/scanner/components/main-list';
 
 export const MainLayout = () => {
 	return (

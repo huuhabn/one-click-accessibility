@@ -4,6 +4,8 @@ import Box from '@elementor/ui/Box';
 import Radio from '@elementor/ui/Radio';
 import Tooltip from '@elementor/ui/Tooltip';
 import Typography from '@elementor/ui/Typography';
+import { useEffect } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import { RemediationForm } from '@ea11y-apps/scanner/components/remediation-form';
 import { BLOCKS } from '@ea11y-apps/scanner/constants';
 import { uxMessaging } from '@ea11y-apps/scanner/constants/ux-messaging';
@@ -12,8 +14,6 @@ import {
 	StyledAccordion,
 	StyledAccordionSummary,
 } from '@ea11y-apps/scanner/styles/manual-fixes.styles';
-import { useEffect } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 
 export const ManageManualLayout = () => {
 	const {

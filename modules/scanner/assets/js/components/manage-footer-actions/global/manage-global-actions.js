@@ -5,12 +5,12 @@ import Button from '@elementor/ui/Button';
 import Menu from '@elementor/ui/Menu';
 import MenuItem from '@elementor/ui/MenuItem';
 import MenuItemText from '@elementor/ui/MenuItemText';
+import { useRef, useState } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import DeleteGlobalItem from '@ea11y-apps/scanner/components/manage-footer-actions/global/delete-global-item';
 import { useGlobalManageActions } from '@ea11y-apps/scanner/hooks/use-global-manage-actions';
 import { StyledBanIcon } from '@ea11y-apps/scanner/styles/app.styles';
 import { scannerItem } from '@ea11y-apps/scanner/types/scanner-item';
-import { useRef, useState } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 
 const ManageGlobalActions = ({ item }) => {
 	const [isOpened, setIsOpened] = useState(false);

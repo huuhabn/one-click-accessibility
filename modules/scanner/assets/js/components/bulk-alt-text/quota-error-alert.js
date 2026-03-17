@@ -1,10 +1,10 @@
 import Alert from '@elementor/ui/Alert';
 import AlertTitle from '@elementor/ui/AlertTitle';
 import Button from '@elementor/ui/Button';
-import { COMPARE_PLAN_URL } from '@ea11y-apps/scanner/constants';
-import { useBulkGeneration } from '@ea11y-apps/scanner/context/bulk-generation-context';
 import { useState } from '@wordpress/element';
 import { __, sprintf } from '@wordpress/i18n';
+import { COMPARE_PLAN_URL } from '@ea11y-apps/scanner/constants';
+import { useBulkGeneration } from '@ea11y-apps/scanner/context/bulk-generation-context';
 
 const QuotaErrorAlert = () => {
 	const { quotaError, progress } = useBulkGeneration();

@@ -1,8 +1,8 @@
 <?php
 
-namespace EA11y\Modules\Core\Components;
+namespace WpCyberNext\Modules\Core\Components;
 
-use EA11y\Classes\Utils\Notice_Base;
+use WpCyberNext\Utils\NoticeBase;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly.
@@ -12,7 +12,7 @@ class Notices {
 	const AJAX_ACTION = 'ea11y_admin_notice_dismiss';
 
 	/**
-	 * @var Notice_Base[] $notices
+	 * @var NoticeBase[] $notices
 	 */
 	public array $notices = [];
 
@@ -44,9 +44,9 @@ class Notices {
 	/**
 	 * @param string $sanitize_text_field
 	 *
-	 * @return Notice_Base|null
+	 * @return NoticeBase|null
 	 */
-	private function get_notice( string $sanitize_text_field ): ?Notice_Base {
+	private function get_notice( string $sanitize_text_field ): ?NoticeBase {
 		return $this->notices[ $sanitize_text_field ] ?? null;
 	}
 

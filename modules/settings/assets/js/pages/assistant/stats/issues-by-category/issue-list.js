@@ -10,9 +10,9 @@ import {
 import Box from '@elementor/ui/Box';
 import Typography from '@elementor/ui/Typography';
 import { styled } from '@elementor/ui/styles';
+import { __ } from '@wordpress/i18n';
 import PropTypes from 'prop-types';
 import { BLOCK_TITLES } from '@ea11y-apps/global/constants';
-import { __ } from '@wordpress/i18n';
 
 // Override titles for specific category keys
 const CATEGORY_TITLE_OVERRIDES = {

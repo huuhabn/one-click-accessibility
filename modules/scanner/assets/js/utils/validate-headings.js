@@ -2,7 +2,7 @@ import {
 	getHeadingXpath,
 	toFlatTree,
 } from '@ea11y-apps/scanner/utils/page-headings';
-import { EA11Y_RULES } from '../rules';
+import { WP_CYBERNEXT_RULES } from '../rules';
 import { HEADING_STATUS } from '../types/heading';
 
 /**
@@ -27,13 +27,13 @@ export const validateHeadings = (headingTree, dismissedHeadingIssues) => {
 	if (h1Titles.length > 1) {
 		h1Titles.forEach((heading) => {
 			heading.status = HEADING_STATUS.ERROR;
-			heading.violationCode = EA11Y_RULES.REDUNDANT_H1_TAGS;
+			heading.violationCode = WP_CYBERNEXT_RULES.REDUNDANT_H1_TAGS;
 		});
 	}
 
 	if (!h1Titles.length) {
 		clone[0].status = HEADING_STATUS.ERROR;
-		clone[0].violationCode = EA11Y_RULES.MISSING_H1_TAG;
+		clone[0].violationCode = WP_CYBERNEXT_RULES.MISSING_H1_TAG;
 	}
 
 	validateHierarchy(clone, dismissedHeadingIssues);
@@ -65,7 +65,7 @@ const validateHierarchy = (
 				!dismissedHeadingIssues.includes(xpath)
 			) {
 				heading.status = HEADING_STATUS.WARNING;
-				heading.violationCode = EA11Y_RULES.INCORRECT_HEADING_HIERARCHY;
+				heading.violationCode = WP_CYBERNEXT_RULES.INCORRECT_HEADING_HIERARCHY;
 			}
 		}
 

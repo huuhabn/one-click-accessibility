@@ -1,6 +1,6 @@
 <?php
 
-namespace EA11y\Modules\Core\Components;
+namespace WpCyberNext\Modules\Core\Components;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly.

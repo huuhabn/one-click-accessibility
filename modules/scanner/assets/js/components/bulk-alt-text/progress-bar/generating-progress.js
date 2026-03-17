@@ -4,9 +4,9 @@ import Box from '@elementor/ui/Box';
 import Button from '@elementor/ui/Button';
 import LinearProgress from '@elementor/ui/LinearProgress';
 import Typography from '@elementor/ui/Typography';
+import { __, sprintf } from '@wordpress/i18n';
 import PropTypes from 'prop-types';
 import PlayerStopIcon from '@ea11y-apps/scanner/icons/player-stop-icon';
-import { __, sprintf } from '@wordpress/i18n';
 
 const GeneratingProgress = ({ progress, onStop }) => {
 	const progressText = sprintf(

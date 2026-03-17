@@ -1,5 +1,5 @@
-import API from '@ea11y-apps/global/api';
 import { addQueryArgs } from '@wordpress/url';
+import API from '@ea11y-apps/global/api';
 
 const wpV2Prefix = '/wp/v2';
 const v1Prefix = '/ea11y/v1';

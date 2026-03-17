@@ -1,4 +1,6 @@
 import { styled } from '@elementor/ui/styles';
+import { useEffect } from '@wordpress/element';
+import { __ } from '@wordpress/i18n';
 import { BottomBar } from '@ea11y/components';
 import { IconDesignSettings, PositionSettings } from '@ea11y/layouts';
 import {
@@ -7,8 +9,6 @@ import {
 	StyledTitle,
 } from '@ea11y/pages/pages.styles';
 import { mixpanelEvents, mixpanelService } from '@ea11y-apps/global/services';
-import { useEffect } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
 
 const IconSettings = () => {
 	useEffect(() => {

@@ -1,20 +1,20 @@
 <?php
 
-namespace EA11y\Modules\Widget;
+namespace WpCyberNext\Modules\Widget;
 
-use EA11y\Classes\Module_Base;
-use EA11y\Modules\Connect\Module as Connect;
-use EA11y\Modules\Settings\Module as SettingsModule;
-use EA11y\Modules\Analytics\Module as AnalyticsModule;
-use EA11y\Modules\Settings\Classes\Settings;
-use EA11y\Classes\Utils;
+use WpCyberNext\ModuleBase;
+use WpCyberNext\Modules\Connect\Module as Connect;
+use WpCyberNext\Modules\Settings\Module as SettingsModule;
+use WpCyberNext\Modules\Analytics\Module as AnalyticsModule;
+use WpCyberNext\Modules\Settings\Classes\Settings;
+use WpCyberNext\Utils;
 use Exception;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly.
 }
 
-class Module extends Module_Base {
+class Module extends ModuleBase {
 
 	public function get_name(): string {
 		return 'widget';
@@ -69,15 +69,15 @@ class Module extends Module_Base {
 			'ea11y-widget',
 			self::get_widget_url() . '?api_key=' . $plan_data->public_api_key,
 			[],
-			EA11Y_VERSION,
+			WP_CYBERNEXT_VERSION,
 			true
 		);
 
 		wp_enqueue_style(
 			'ea11y-widget-fonts',
-			EA11Y_ASSETS_URL . 'build/fonts.css',
+			WP_CYBERNEXT_ASSETS_URL . 'build/fonts.css',
 			[],
-			EA11Y_VERSION
+			WP_CYBERNEXT_VERSION
 		);
 
 		$is_analytics_enabled = AnalyticsModule::is_active();
@@ -222,8 +222,8 @@ class Module extends Module_Base {
 
 	public static function component_list(): array {
 		return [
-			'Cache_Compatibility',
-			'Gutenberg_Link',
+			'CacheCompatibility',
+			'GutenbergLink',
 		];
 	}
 
@@ -240,7 +240,7 @@ class Module extends Module_Base {
 	 * @param \Elementor\Core\DynamicTags\Manager $dynamic_tags_manager
 	 */
 	public function register_dynamic_tag( $dynamic_tags_manager ) {
-		$dynamic_tags_manager->register( new Components\Ally_Trigger() );
+		$dynamic_tags_manager->register( new Components\AllyTrigger() );
 	}
 
 	public function render_dynamic_tag_handler() {

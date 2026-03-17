@@ -1,6 +1,6 @@
 import Image from '@elementor/ui/Image';
-import PropTypes from 'prop-types';
 import { memo } from '@wordpress/element';
+import PropTypes from 'prop-types';
 
 const BulkBannerImageStack = ({ images, count }) => {
 	return (

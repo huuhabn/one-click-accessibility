@@ -5,10 +5,10 @@ import {
 	PieChart as MuiPieChart,
 	pieArcLabelClasses,
 } from '@mui/x-charts/PieChart';
+import { useEffect, useRef, useState } from '@wordpress/element';
 import { NoData } from '@ea11y/components/analytics/components/no-data';
 import { PieChartTitle } from '@ea11y/components/analytics/components/pie-chart-title';
 import { PieTooltip } from '@ea11y/components/analytics/components/pie-tooltip';
-import { useEffect, useRef, useState } from '@wordpress/element';
 import { FEATURE_MAPPER, CHARTS_COLORS } from '../../../constants';
 import { useAnalyticsContext } from '../../../contexts/analytics-context';
 

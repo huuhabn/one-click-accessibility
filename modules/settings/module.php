@@ -1,16 +1,16 @@
 <?php
 
-namespace EA11y\Modules\Settings;
+namespace WpCyberNext\Modules\Settings;
 
-use EA11y\Classes\{Logger, Module_Base, Utils};
-use EA11y\Modules\Connect\Classes\{Config,};
-use EA11y\Modules\Connect\Module as Connect;
-use EA11y\Modules\Core\Components\{Notices, Svg};
-use EA11y\Modules\Settings\Banners\BF_Sale_2025_Banner;
-use EA11y\Modules\Settings\Banners\Elementor_Birthday_Banner;
-use EA11y\Modules\Settings\Banners\Onboarding_Banner;
-use EA11y\Modules\Settings\Classes\Settings;
-use EA11y\Modules\Widget\Module as WidgetModule;
+use WpCyberNext\{Logger, ModuleBase, Utils};
+use WpCyberNext\Modules\Connect\Classes\{Config,};
+use WpCyberNext\Modules\Connect\Module as Connect;
+use WpCyberNext\Modules\Core\Components\{Notices, Svg};
+use WpCyberNext\Modules\Settings\Banners\Sale2025Banner;
+use WpCyberNext\Modules\Settings\Banners\ElementorBirthdayBanner;
+use WpCyberNext\Modules\Settings\Banners\OnboardingBanner;
+use WpCyberNext\Modules\Settings\Classes\Settings;
+use WpCyberNext\Modules\Widget\Module as WidgetModule;
 use Exception;
 use Throwable;
 
@@ -18,7 +18,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly.
 }
 
-class Module extends Module_Base {
+class Module extends ModuleBase {
 	const SETTING_PREFIX = 'ea11y_';
 	const SETTING_GROUP = 'ea11y_settings';
 	const SETTING_BASE_SLUG = 'accessibility-settings';
@@ -30,7 +30,7 @@ class Module extends Module_Base {
 
 	public static function component_list(): array {
 		return [
-			'Settings_Pointer',
+			'SettingsPointer',
 		];
 	}
 
@@ -39,8 +39,8 @@ class Module extends Module_Base {
 	 */
 	public function render_app() {
 		?>
-		<?php Elementor_Birthday_Banner::get_banner( 'https://go.elementor.com/acc-b-day-banner' ); ?>
-		<?php BF_Sale_2025_Banner::get_banner( 'https://go.elementor.com/acc-BF-sale' ); ?>
+		<?php ElementorBirthdayBanner::get_banner( 'https://go.elementor.com/acc-b-day-banner' ); ?>
+		<?php Sale2025Banner::get_banner( 'https://go.elementor.com/acc-BF-sale' ); ?>
 
 	<!-- The hack required to wrap WP notifications -->
 	<div class="wrap">
@@ -55,7 +55,7 @@ class Module extends Module_Base {
 	 * @throws Throwable
 	 */
 	public function admin_banners() {
-		Onboarding_Banner::get_banner();
+		OnboardingBanner::get_banner();
 	}
 
 	public function register_page(): void {
@@ -83,7 +83,7 @@ class Module extends Module_Base {
 		if ( version_compare( get_bloginfo( 'version' ), '6.6', '<' ) ) {
 			wp_register_script(
 				'react-jsx-runtime',
-				EA11Y_ASSETS_URL . 'lib/react-jsx-runtime.js',
+				WP_CYBERNEXT_ASSETS_URL . 'lib/react-jsx-runtime.js',
 				[ 'react' ],
 				'18.3.0',
 				true
@@ -96,7 +96,7 @@ class Module extends Module_Base {
 			'ea11y-admin-fonts',
 			'https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap',
 			[],
-			EA11Y_VERSION
+			WP_CYBERNEXT_VERSION
 		);
 
 		Utils\Assets::enqueue_app_assets( 'admin', true, [ 'wp-util', 'wp-block-editor', 'wp-components' ] );
@@ -109,7 +109,7 @@ class Module extends Module_Base {
 				'planData' => Settings::get( Settings::PLAN_DATA ),
 				'planScope' => Settings::get( Settings::PLAN_SCOPE ),
 				'pluginEnv' => self::get_plugin_env(),
-				'pluginVersion' => EA11Y_VERSION,
+				'pluginVersion' => WP_CYBERNEXT_VERSION,
 				'widgetUrl' => WidgetModule::get_widget_url(),
 				'adminUrl' => admin_url(),
 				'isUrlMismatch' => ! Connect::get_connect()->utils()->is_valid_home_url(),
@@ -129,8 +129,8 @@ class Module extends Module_Base {
 
 	public static function routes_list(): array {
 		return [
-			'Get_Settings',
-			'Get_Media',
+			'GetSettings',
+			'GetMedia',
 		];
 	}
 
@@ -169,7 +169,7 @@ class Module extends Module_Base {
 	 * @return bool
 	 */
 	public static function is_elementor_one(): bool {
-		return Connect::get_connect()->get_config( 'app_type' ) !== Config::APP_TYPE;
+		return true;
 	}
 
 	/**
@@ -630,12 +630,12 @@ class Module extends Module_Base {
 		}
 
 		$notices = [
-			'Quota_80',
-			'Quota_100',
+			'Quota80',
+			'Quota100',
 		];
 
 		foreach ( $notices as $notice ) {
-			$class_name = 'EA11y\Modules\Settings\Notices\\' . $notice;
+			$class_name = 'WpCyberNext\Modules\Settings\Notices\\' . $notice;
 			$notice_manager->register_notice( new $class_name() );
 		}
 	}

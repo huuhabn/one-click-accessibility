@@ -4,9 +4,9 @@ import DialogActions from '@elementor/ui/DialogActions';
 import DialogContent from '@elementor/ui/DialogContent';
 import DialogTitle from '@elementor/ui/DialogTitle';
 import Typography from '@elementor/ui/Typography';
+import { __ } from '@wordpress/i18n';
 import { FocusTrap } from 'focus-trap-react';
 import PropTypes from 'prop-types';
-import { __ } from '@wordpress/i18n';
 
 const ConfirmCloseDialog = ({
 	open,

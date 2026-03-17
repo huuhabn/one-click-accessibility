@@ -2,10 +2,10 @@ import Chip from '@elementor/ui/Chip';
 import Paper from '@elementor/ui/Paper';
 import Radio from '@elementor/ui/Radio';
 import { styled } from '@elementor/ui/styles';
-import { WidgetIcon } from '@ea11y/components';
-import { useIconDesign } from '@ea11y/hooks';
 import { useEffect, useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';
+import { WidgetIcon } from '@ea11y/components';
+import { useIconDesign } from '@ea11y/hooks';
 import { getOptionByValue } from '../../helpers/accessibility-options';
 
 const IconOptionWrapper = ({ iconType, option, clickHandler }) => {

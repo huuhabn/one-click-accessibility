@@ -1,6 +1,6 @@
 <?php
 
-namespace EA11y\Modules\Scanner\exceptions;
+namespace WpCyberNext\Modules\Scanner\exceptions;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly
