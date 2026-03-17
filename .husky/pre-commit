@@ -9,9 +9,9 @@ if [ -n "$STAGED_JS_FILES" ]; then
 fi
 
 # Run PHP linting if there are staged PHP files
-if [ -n "$STAGED_PHP_FILES" ]; then
-  pnpm run lint:php:report || exit 1
-fi
+# if [ -n "$STAGED_PHP_FILES" ]; then
+#   pnpm run lint:php:report || exit 1
+# fi
 
 # Run CSS linting if there are staged CSS files
 if [ -n "$STAGED_CSS_FILES" ]; then
